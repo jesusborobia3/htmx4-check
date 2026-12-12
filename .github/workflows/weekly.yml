@@ -1,0 +1,37 @@
+name: weekly index
+
+on:
+  schedule:
+    - cron: '23 6 * * 4'
+  push:
+    branches: [main]
+    paths: ['index/build.js', 'src/ext.js', 'src/scan.js', 'src/rules.js', 'src/semver.js', '.github/workflows/weekly.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Scan the htmx extensions published on npm
+        run: node index/build.js --max 300
+      - name: Tests (shape of the new index)
+        run: npm test
+      - name: Commit data
+        run: |
+          git config user.name "htmx4-check bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: weekly index $(date -u +%F)"
+          git pull --rebase -q origin main
+          git push

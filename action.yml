@@ -13,6 +13,9 @@ inputs:
   strict:
     description: "true to fail on warnings too"
     default: "false"
+  summary:
+    description: "true to write a Markdown table of the findings to the job summary"
+    default: "true"
 runs:
   using: composite
   steps:
@@ -21,9 +24,18 @@ runs:
         H4_PATHS: ${{ inputs.paths }}
         H4_COMPAT: ${{ inputs.compat }}
         H4_STRICT: ${{ inputs.strict }}
+        H4_SUMMARY: ${{ inputs.summary }}
       run: |
         args=(--format github)
         [ "$H4_COMPAT" = "true" ] && args+=(--compat)
         [ "$H4_STRICT" = "true" ] && args+=(--strict)
         read -ra p <<< "$H4_PATHS"
+        set +e
         node "$GITHUB_ACTION_PATH/bin/htmx4-check.js" "${p[@]}" "${args[@]}"
+        code=$?
+        if [ "$H4_SUMMARY" = "true" ] && [ -n "$GITHUB_STEP_SUMMARY" ]; then
+          margs=(--format markdown)
+          [ "$H4_COMPAT" = "true" ] && margs+=(--compat)
+          node "$GITHUB_ACTION_PATH/bin/htmx4-check.js" "${p[@]}" "${margs[@]}" >> "$GITHUB_STEP_SUMMARY"
+        fi
+        exit $code

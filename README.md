@@ -25,7 +25,8 @@ At the end it lists the changes that cannot be found line by line (`fetch()` ins
 ## Options
 
 ```
---format text|json|github   github = workflow annotations
+--format <fmt>              text, json, github (workflow annotations),
+                            sarif (code scanning) or markdown (PR comment, job summary)
 --compat                    you load htmx-2-compat: what it restores becomes info
 --strict                    exit 1 on warnings too
 --exclude <substring>       skip paths (repeatable)
@@ -45,7 +46,25 @@ Exit code: 1 if there are errors (or warnings with `--strict`), 2 on bad argumen
     paths: templates static
     # compat: true
     # strict: true
+    # summary: false   # skip the Markdown table in the job summary
 ```
+
+For GitHub code scanning, run the CLI with `--format sarif > htmx4.sarif` and upload it with `github/codeql-action/upload-sarif`.
+
+## Extension index
+
+`data/extensions.json` lists every htmx extension on npm that calls `defineExtension` or `registerExtension` (found through the npm search API, sorted by weekly downloads). Each one is scanned from its published tarball every Thursday:
+
+- **ready**: registers with `htmx.registerExtension` only (htmx 4).
+- **dual**: registers with both, so it runs on htmx 2 and 4. The old event names it still uses are usually the htmx 2 branch.
+- **core**: an official htmx 2 extension that htmx 4 replaces with a core one (`hx-sse`, `hx-ws`, `hx-preload`, `hx-head`).
+- **breaks**: `htmx.defineExtension` only. htmx 4 has no such function, so the extension never loads.
+
+It also records the htmx 2 callbacks each one uses (`onEvent`, `transformResponse`, `handleSwap`…), the htmx 4 hooks and any hook htmx 4 never fires (checked against the event names in the `htmx.org` tarball), the `htmx.org` peer range and whether it admits 4, and the newest pre-release when it is ahead of `latest`.
+
+First pass (2026-12-12, htmx 4.0.2): 96 extensions. 72 break (36k downloads a week), 4 are replaced by core extensions (48k), 10 are dual and 10 are ready. Five of the broken ones declare a peer range that admits htmx 4, so npm installs them without a warning.
+
+Rebuild it with `node index/build.js` (Node 18+, about four minutes).
 
 ## Keeping up with the guide
 
