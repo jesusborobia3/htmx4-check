@@ -2,6 +2,7 @@
 const fs = require('fs');
 const path = require('path');
 const R = require('./rules');
+const { indexUrl } = require('./anchor');
 
 const EXTENSIONS = new Set([
   '.html', '.htm', '.xhtml', '.jinja', '.jinja2', '.j2', '.njk', '.nunjucks', '.hbs', '.handlebars',
@@ -260,6 +261,10 @@ function scanText(text, file = '<text>') {
     seen.add(k);
     return true;
   });
+  // Point each htmx-ext-* package at its row in the extension index.
+  findings = findings.map((f) => (f.id === 'ext/package' && f.match
+    ? { ...f, message: `${f.message} Status of ${f.match.replace(/@.*$/, '')}: ${indexUrl(f.match.replace(/@.*$/, ''))}` }
+    : f));
   findings.sort((a, b) => a.line - b.line || a.col - b.col);
   return findings.map((f) => ({ file, ...f }));
 }

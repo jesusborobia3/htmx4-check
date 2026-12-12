@@ -66,9 +66,11 @@ First pass (2026-12-12, htmx 4.0.2): 96 extensions. 72 break (36k downloads a we
 
 Rebuild it with `node index/build.js` (Node 18+, about four minutes).
 
+The table is published at **https://jesusborobia3.github.io/htmx4-check/**, with a row (and an anchor) per package, filters by verdict and an [RSS feed](https://jesusborobia3.github.io/htmx4-check/feed.xml) of verdict changes between weekly runs: a new release that moves to htmx 4, a pre-release that does, or a rule change. When the CLI finds an `htmx-ext-*` package in your code or `package.json`, it links to that package's row. Build the page locally with `node index/site.js data site`.
+
 ## Keeping up with the guide
 
-`data/guide-names.json` holds every name in the guide's "Renames and Removals" tables and the hash of the guide. A test fails if a name in the guide has no rule. 
+`data/guide-names.json` holds every name in the guide's "Renames and Removals" tables and the hash of the guide. A test fails if a name in the guide has no rule, and every Thursday `index/guide-watch.js` downloads the guide again: if its hash changed, the workflow opens an issue listing the rows added or removed and the names that have no rule yet. Refresh the saved copy with `node index/guide-watch.js --save` once the rules are updated.
 
 ## Limits
 
