@@ -1,0 +1,29 @@
+name: htmx4-check
+description: Annotate the lines that break when moving from htmx 2 to htmx 4
+branding:
+  icon: alert-triangle
+  color: blue
+inputs:
+  paths:
+    description: Space-separated paths to scan
+    default: .
+  compat:
+    description: "true if you load the htmx-2-compat extension"
+    default: "false"
+  strict:
+    description: "true to fail on warnings too"
+    default: "false"
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        H4_PATHS: ${{ inputs.paths }}
+        H4_COMPAT: ${{ inputs.compat }}
+        H4_STRICT: ${{ inputs.strict }}
+      run: |
+        args=(--format github)
+        [ "$H4_COMPAT" = "true" ] && args+=(--compat)
+        [ "$H4_STRICT" = "true" ] && args+=(--strict)
+        read -ra p <<< "$H4_PATHS"
+        node "$GITHUB_ACTION_PATH/bin/htmx4-check.js" "${p[@]}" "${args[@]}"

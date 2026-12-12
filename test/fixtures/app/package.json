@@ -1,0 +1,8 @@
+{
+  "name": "demo-app",
+  "private": true,
+  "dependencies": {
+    "htmx.org": "^2.0.4",
+    "htmx-ext-response-targets": "^2.0.2"
+  }
+}

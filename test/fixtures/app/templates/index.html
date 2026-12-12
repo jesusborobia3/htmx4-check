@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <script src="https://unpkg.com/htmx.org@2.0.4"></script>
+  <script src="https://unpkg.com/htmx-ext-sse@2.2.2/sse.js"></script>
+  <meta name="htmx-config" content='{"defaultSwapStyle":"outerHTML","selfRequestsOnly":true}'>
+</head>
+<body hx-boost="true" hx-ext="sse">
+  <div hx-target="#result" hx-confirm="Sure?">
+    <button hx-post="/save" hx-disabled-elt="this">Save</button>
+    <button hx-delete="/item/1">Delete</button>
+  </div>
+  <div hx-disable>raw html here</div>
+  <input name="q" hx-get="/search" hx-trigger="keyup changed delay:300ms from:(closest form)">
+  <div hx-get="/feed" hx-trigger="every 2s queue:all"></div>
+  <form hx-post="/x" hx-vars="count: 1" hx-on::after-request="this.reset()"></form>
+  <div hx-get="/ok" hx-target:inherited="#ok"></div>
+  <a hx-boost="true" href="/about">About</a>
+  <!-- htmx4-check-ignore-next-line -->
+  <div hx-params="*"></div>
+  <div hx-history="false"></div> <!-- htmx4-check-ignore -->
+</body>
+</html>

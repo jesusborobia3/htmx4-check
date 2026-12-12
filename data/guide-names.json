@@ -1,0 +1,379 @@
+{
+  "source": "https://raw.githubusercontent.com/bigskysoftware/htmx/four-dev/www/src/content/docs/whats-new-in-htmx-4.md",
+  "checked": "2026-12-12",
+  "sha256": "fdfd6704a34a9c409fcadae7ea6dd1271755237c6331c255e14ce0ebce7ac938",
+  "names": {
+    "attributes": [
+      {
+        "name": "hx-disable",
+        "type": "renamed"
+      },
+      {
+        "name": "hx-disabled-elt",
+        "type": "renamed"
+      },
+      {
+        "name": "hx-vars",
+        "type": "removed"
+      },
+      {
+        "name": "hx-params",
+        "type": "removed"
+      },
+      {
+        "name": "hx-prompt",
+        "type": "removed"
+      },
+      {
+        "name": "hx-ext",
+        "type": "removed"
+      },
+      {
+        "name": "hx-disinherit",
+        "type": "removed"
+      },
+      {
+        "name": "hx-inherit",
+        "type": "removed"
+      },
+      {
+        "name": "hx-request",
+        "type": "removed"
+      },
+      {
+        "name": "hx-history",
+        "type": "removed"
+      }
+    ],
+    "events": [
+      {
+        "name": "htmx:afterOnLoad",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:afterProcessNode",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:afterRequest",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:afterSettle",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:afterSwap",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:beforeCleanupElement",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:beforeHistorySave",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:beforeOnLoad",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:beforeProcessNode",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:beforeRequest",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:beforeSwap",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:configRequest",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:historyCacheMiss",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:historyRestore",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:load",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:oobAfterSwap",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:oobBeforeSwap",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:pushedIntoHistory",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:replacedInHistory",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:responseError",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:sendError",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:swapError",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:targetError",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:timeout",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx:validation:validate",
+        "type": "removed"
+      },
+      {
+        "name": "htmx:validation:failed",
+        "type": "removed"
+      },
+      {
+        "name": "htmx:validation:halted",
+        "type": "removed"
+      },
+      {
+        "name": "htmx:xhr:loadstart",
+        "type": "removed"
+      },
+      {
+        "name": "htmx:xhr:loadend",
+        "type": "removed"
+      },
+      {
+        "name": "htmx:xhr:progress",
+        "type": "removed"
+      },
+      {
+        "name": "htmx:xhr:abort",
+        "type": "removed"
+      }
+    ],
+    "config": [
+      {
+        "name": "defaultSwapStyle",
+        "type": "renamed"
+      },
+      {
+        "name": "globalViewTransitions",
+        "type": "renamed"
+      },
+      {
+        "name": "historyEnabled",
+        "type": "renamed"
+      },
+      {
+        "name": "includeIndicatorStyles",
+        "type": "renamed"
+      },
+      {
+        "name": "timeout",
+        "type": "renamed"
+      },
+      {
+        "name": "defaultTimeout",
+        "type": "default changed"
+      },
+      {
+        "name": "defaultSettleDelay",
+        "type": "default changed"
+      },
+      {
+        "name": "addedClass",
+        "type": "removed"
+      },
+      {
+        "name": "allowEval",
+        "type": "removed"
+      },
+      {
+        "name": "allowNestedOobSwaps",
+        "type": "removed"
+      },
+      {
+        "name": "allowScriptTags",
+        "type": "removed"
+      },
+      {
+        "name": "attributesToSettle",
+        "type": "removed"
+      },
+      {
+        "name": "defaultSwapDelay",
+        "type": "removed"
+      },
+      {
+        "name": "disableSelector",
+        "type": "removed"
+      },
+      {
+        "name": "getCacheBusterParam",
+        "type": "removed"
+      },
+      {
+        "name": "historyCacheSize",
+        "type": "removed"
+      },
+      {
+        "name": "ignoreTitle",
+        "type": "removed"
+      },
+      {
+        "name": "inlineStyleNonce",
+        "type": "removed"
+      },
+      {
+        "name": "methodsThatUseUrlParams",
+        "type": "removed"
+      },
+      {
+        "name": "refreshOnHistoryMiss",
+        "type": "removed"
+      },
+      {
+        "name": "responseHandling",
+        "type": "removed"
+      },
+      {
+        "name": "scrollBehavior",
+        "type": "removed"
+      },
+      {
+        "name": "scrollIntoViewOnBoost",
+        "type": "removed"
+      },
+      {
+        "name": "selfRequestsOnly",
+        "type": "removed"
+      },
+      {
+        "name": "settlingClass",
+        "type": "removed"
+      },
+      {
+        "name": "swappingClass",
+        "type": "removed"
+      },
+      {
+        "name": "triggerSpecsCache",
+        "type": "removed"
+      },
+      {
+        "name": "useTemplateFragments",
+        "type": "removed"
+      },
+      {
+        "name": "withCredentials",
+        "type": "removed"
+      },
+      {
+        "name": "wsBinaryType",
+        "type": "removed"
+      },
+      {
+        "name": "wsReconnectDelay",
+        "type": "removed"
+      }
+    ],
+    "requestHeaders": [
+      {
+        "name": "HX-Trigger",
+        "type": "changed format"
+      },
+      {
+        "name": "HX-Target",
+        "type": "changed format"
+      },
+      {
+        "name": "HX-Trigger-Name",
+        "type": "removed"
+      },
+      {
+        "name": "HX-Prompt",
+        "type": "restored by ext"
+      }
+    ],
+    "responseHeaders": [
+      {
+        "name": "HX-Trigger-After-Swap",
+        "type": "removed"
+      },
+      {
+        "name": "HX-Trigger-After-Settle",
+        "type": "removed"
+      }
+    ],
+    "api": [
+      {
+        "name": "htmx.addClass()",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.removeClass()",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.toggleClass()",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.closest()",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.remove()",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.off()",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.location()",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.defineExtension()",
+        "type": "renamed"
+      },
+      {
+        "name": "htmx.logAll()",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.logNone()",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.logger",
+        "type": "removed"
+      },
+      {
+        "name": "htmx.onLoad()",
+        "type": "changed"
+      }
+    ]
+  }
+}
