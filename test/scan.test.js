@@ -2,7 +2,7 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const path = require('path');
-const { execFileSync } = require('child_process');
+const { execFileSync, spawnSync } = require('child_process');
 const { scanText, scanPaths } = require('../src/scan');
 const { main, parseArgs } = require('../bin/htmx4-check');
 const guide = require('../src/guide');
@@ -161,6 +161,23 @@ test('CLI: --compat turns covered findings into info', () => {
   const ev = j.findings.find((f) => f.id === 'event/afterSwap');
   assert.strictEqual(ev.severity, 'info');
   assert.strictEqual(typeof main, 'function');
+});
+
+test('CLI: rule selection and skipping control reports and exit codes', () => {
+  const bin = path.join(__dirname, '..', 'bin', 'htmx4-check.js');
+  const run = (...options) => spawnSync(process.execPath, [bin, FIX, '--format', 'json', ...options], {
+    encoding: 'utf8',
+  });
+
+  const filtered = run('--rule', 'attr/hx-disable', '--rule=event/afterSwap', '--skip-rule=event/afterSwap');
+  assert.strictEqual(filtered.status, 1, filtered.stderr);
+  assert.deepStrictEqual([...new Set(JSON.parse(filtered.stdout).findings.map((finding) => finding.id))], ['attr/hx-disable']);
+
+  const suppressed = run('--rule=attr/hx-disable', '--skip-rule', 'attr/hx-disable', '--strict');
+  assert.strictEqual(suppressed.status, 0, suppressed.stderr);
+  assert.deepStrictEqual(JSON.parse(suppressed.stdout).findings, []);
+
+  assert.strictEqual(run('--skip-rule', '--strict').status, 2);
 });
 
 test('vendored htmx copies are skipped, user files named htmx-* are not', () => {

@@ -289,6 +289,8 @@ function* walk(root, opts = {}) {
 
 function scanPaths(paths, opts = {}) {
   const all = [];
+  const rules = new Set(opts.rules);
+  const skipRules = new Set(opts.skipRules);
   let files = 0;
   for (const root of paths) {
     for (const file of walk(root, opts)) {
@@ -297,7 +299,8 @@ function scanPaths(paths, opts = {}) {
       if (st.size > MAX_BYTES) continue;
       const text = fs.readFileSync(file, 'utf8');
       files++;
-      all.push(...scanText(text, file));
+      const findings = scanText(text, file);
+      all.push(...findings.filter(({ id }) => (!rules.size || rules.has(id)) && !skipRules.has(id)));
     }
   }
   return { files, findings: all };
