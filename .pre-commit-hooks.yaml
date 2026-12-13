@@ -1,0 +1,9 @@
+- id: htmx4-check
+  name: Check templates for htmx 4 migration issues
+  entry: htmx4-check
+  language: node
+  types: [text]
+  files: >-
+    (?ix)\.(htm|html|xhtml|jinja|jinja2|j2|njk|nunjucks|hbs|handlebars|mustache|
+    liquid|twig|erb|haml|slim|ejs|pug|jade|blade\.php|cshtml|razor|vbhtml|templ|
+    gohtml|tmpl|tpl|gotmpl|jte|heex|eex|leex|jsx|tsx|vue|svelte|astro|marko|cfm|mdx)$

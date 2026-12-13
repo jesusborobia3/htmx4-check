@@ -37,6 +37,23 @@ Ignore a line with a comment containing `htmx4-check-ignore`, the next line with
 
 Exit code: 1 if there are errors (or warnings with `--strict`), 2 on bad arguments.
 
+## pre-commit
+
+Add the hook to `.pre-commit-config.yaml`, pinning a tag or commit that includes
+`.pre-commit-hooks.yaml`:
+
+```yaml
+repos:
+  - repo: https://github.com/jesusborobia3/htmx4-check
+    rev: <tag-or-commit-with-the-hook>
+    hooks:
+      - id: htmx4-check
+        # args: [--strict]
+```
+
+Run `pre-commit install` to check changed templates on each commit, or
+`pre-commit run htmx4-check --all-files` to check all tracked templates.
+
 ## GitHub Action
 
 ```yaml
