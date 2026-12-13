@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:27:14.538Z",
+ "generated": "2026-12-13T18:21:33.327Z",
  "target": "4.0.2",
  "htmxLatest": "2.0.11",
  "knownHooks": [
@@ -73,15 +73,15 @@
  "source": "npm search (htmx-ext, keywords htmx / htmx-extension / htmx-ext, \"htmx extension\"), packages that call defineExtension or registerExtension, sorted by weekly downloads; latest version, plus the newest pre-release if it is ahead",
  "summary": {
   "extensions": 96,
-  "weekly": 86807,
+  "weekly": 87222,
   "byVerdict": {
    "core": {
     "count": 4,
-    "weekly": 48132
+    "weekly": 48544
    },
    "breaks": {
     "count": 72,
-    "weekly": 35965
+    "weekly": 35970
    },
    "ready": {
     "count": 10,
@@ -89,7 +89,7 @@
    },
    "dual": {
     "count": 10,
-    "weekly": 1022
+    "weekly": 1020
    }
   }
  },
@@ -98,7 +98,7 @@
  },
  "extensions": [
   {
-   "weekly": 17249,
+   "weekly": 17769,
    "name": "htmx-ext-sse",
    "version": "2.2.4",
    "published": "2025-10-18T03:35:16.479Z",
@@ -140,7 +140,7 @@
    }
   },
   {
-   "weekly": 13539,
+   "weekly": 13254,
    "name": "htmx-ext-ws",
    "version": "2.0.4",
    "published": "2025-10-18T03:35:18.425Z",
@@ -202,37 +202,7 @@
    }
   },
   {
-   "weekly": 10068,
-   "name": "htmx-ext-response-targets",
-   "version": "2.0.4",
-   "published": "2025-10-18T03:35:11.721Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "response-targets"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 3,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/response-targets.esm.js",
-     "line": 101
-    }
-   ]
-  },
-  {
-   "weekly": 9994,
+   "weekly": 10171,
    "name": "htmx-ext-preload",
    "version": "2.1.2",
    "published": "2025-10-18T03:35:07.694Z",
@@ -271,6 +241,36 @@
     "ext": "hx-preload",
     "url": "https://four.htmx.org/extensions/hx-preload"
    }
+  },
+  {
+   "weekly": 10068,
+   "name": "htmx-ext-response-targets",
+   "version": "2.0.4",
+   "published": "2025-10-18T03:35:11.721Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "response-targets"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 3,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/response-targets.esm.js",
+     "line": 101
+    }
+   ]
   },
   {
    "weekly": 7350,
@@ -1438,45 +1438,6 @@
   },
   {
    "weekly": 45,
-   "name": "hx-tomselect",
-   "version": "2.0.0",
-   "published": "2026-04-02T10:41:13.499Z",
-   "repository": "https://github.com/KiwiKid/hx-tomselect",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "dual",
-   "api": "both",
-   "extNames": [
-    "tomselect"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [
-    "htmx_after_init"
-   ],
-   "unknownHooks": [],
-   "errors": 5,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 3,
-     "file": "hx-tomselect.js",
-     "line": 277
-    },
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 2,
-     "file": "hx-tomselect.js",
-     "line": 364
-    }
-   ]
-  },
-  {
-   "weekly": 40,
    "name": "hx-prep",
    "version": "1.0.0",
    "published": "2025-05-11T08:13:13.353Z",
@@ -1516,6 +1477,45 @@
      "count": 1,
      "file": "dist/index.js",
      "line": 27
+    }
+   ]
+  },
+  {
+   "weekly": 45,
+   "name": "hx-tomselect",
+   "version": "2.0.0",
+   "published": "2026-04-02T10:41:13.499Z",
+   "repository": "https://github.com/KiwiKid/hx-tomselect",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [
+    "tomselect"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [
+    "htmx_after_init"
+   ],
+   "unknownHooks": [],
+   "errors": 5,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 3,
+     "file": "hx-tomselect.js",
+     "line": 277
+    },
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 2,
+     "file": "hx-tomselect.js",
+     "line": 364
     }
    ]
   },
@@ -2618,54 +2618,6 @@
   },
   {
    "weekly": 15,
-   "name": "@hibira-io/htmx",
-   "version": "0.1.0",
-   "published": "2026-11-01T14:47:23.909Z",
-   "repository": "https://github.com/hibira-io/htmx",
-   "peerRange": "^2.0.0 || ^4.0.0",
-   "peerAdmits4": true,
-   "verdict": "dual",
-   "api": "both",
-   "extNames": [
-    "hibira"
-   ],
-   "v2Hooks": [
-    "onEvent",
-    "getSelectors"
-   ],
-   "v4Hooks": [
-    "htmx_after_process",
-    "htmx_before_cleanup"
-   ],
-   "unknownHooks": [],
-   "errors": 7,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 3,
-     "file": "index.js",
-     "line": 1
-    },
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/hibira.js",
-     "line": 219
-    },
-    {
-     "id": "event/beforeCleanupElement",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/hibira.js",
-     "line": 220
-    }
-   ]
-  },
-  {
-   "weekly": 15,
    "name": "htmx-ext-hold",
    "version": "0.2.0",
    "published": "2025-10-02T04:06:58.323Z",
@@ -2770,6 +2722,54 @@
      "count": 1,
      "file": "no-load.js",
      "line": 10
+    }
+   ]
+  },
+  {
+   "weekly": 13,
+   "name": "@hibira-io/htmx",
+   "version": "0.1.0",
+   "published": "2026-11-01T14:47:23.909Z",
+   "repository": "https://github.com/hibira-io/htmx",
+   "peerRange": "^2.0.0 || ^4.0.0",
+   "peerAdmits4": true,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [
+    "hibira"
+   ],
+   "v2Hooks": [
+    "onEvent",
+    "getSelectors"
+   ],
+   "v4Hooks": [
+    "htmx_after_process",
+    "htmx_before_cleanup"
+   ],
+   "unknownHooks": [],
+   "errors": 7,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 3,
+     "file": "index.js",
+     "line": 1
+    },
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/hibira.js",
+     "line": 219
+    },
+    {
+     "id": "event/beforeCleanupElement",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/hibira.js",
+     "line": 220
     }
    ]
   },
