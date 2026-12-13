@@ -1,0 +1,7 @@
+# Test scan exclusions
+generated/
+/root-only.html
+*.tmp.html
+!keep.tmp.html
+templates/private.html
+cache/**/index.html

@@ -35,6 +35,10 @@ At the end it lists the changes that cannot be found line by line (`fetch()` ins
 
 Ignore a line with a comment containing `htmx4-check-ignore`, the next line with `htmx4-check-ignore-next-line`, a whole file with `htmx4-check-disable-file`. `node_modules`, build folders and vendored copies of htmx are skipped.
 
+When scanning a directory, the walker also reads its root `.gitignore`.
+It supports file and directory patterns, globs with `*`, `?` and `**`, and
+`!` exceptions. Files passed directly on the command line are still scanned.
+
 Exit code: 1 if there are errors (or warnings with `--strict`), 2 on bad arguments.
 
 ## GitHub Action

@@ -1,6 +1,8 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert');
+const fs = require('node:fs');
+const os = require('node:os');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { scanText, scanPaths } = require('../src/scan');
@@ -9,6 +11,29 @@ const guide = require('../src/guide');
 
 const ids = (text, file = 'x.html') => scanText(text, file).map((f) => f.id);
 const FIX = path.join(__dirname, 'fixtures', 'app');
+
+test('scanPaths respects the root .gitignore when walking a directory', (t) => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'htmx4-ignore-'));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  fs.copyFileSync(path.join(__dirname, 'fixtures', 'gitignore-patterns.txt'), path.join(root, '.gitignore'));
+  const add = (file) => {
+    const destination = path.join(root, file);
+    fs.mkdirSync(path.dirname(destination), { recursive: true });
+    fs.writeFileSync(destination, '<div hx-disable></div>');
+  };
+  const scanned = ['keep.tmp.html', 'other/private.html', 'templates/root-only.html'];
+  for (const file of [
+    ...scanned,
+    'generated/a.html', 'templates/generated/b.html', 'root-only.html', 'discard.tmp.html',
+    'templates/private.html', 'cache/index.html', 'cache/sub/index.html',
+  ]) add(file);
+
+  const found = scanPaths([root]);
+  assert.strictEqual(found.files, scanned.length);
+  assert.deepStrictEqual(found.findings.map(({ file }) => path.relative(root, file)).sort(),
+    scanned.map((file) => path.normalize(file)).sort());
+  assert.strictEqual(scanPaths([path.join(root, 'root-only.html')]).files, 1);
+});
 
 test('hx-disable and hx-disabled-elt are told apart', () => {
   assert.deepStrictEqual(ids('<div hx-disable></div>'), ['attr/hx-disable']);
