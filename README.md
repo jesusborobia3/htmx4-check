@@ -79,6 +79,21 @@ repos:
 Run `pre-commit install` to check changed templates on each commit, or
 `pre-commit run htmx4-check --all-files` to check all tracked templates.
 
+Set defaults in an optional `.htmx4-check.json` in the directory where you
+run the CLI:
+
+```json
+{
+  "exclude": ["generated/"],
+  "compat": false,
+  "strict": true,
+  "quiet": false
+}
+```
+
+All four keys are optional. CLI flags take precedence. When you pass one or
+more `--exclude` flags, that list replaces the configured exclusions.
+
 ## GitHub Action
 
 ```yaml

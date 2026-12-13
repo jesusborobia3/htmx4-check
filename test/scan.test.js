@@ -1,6 +1,8 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert');
+const fs = require('node:fs');
+const os = require('node:os');
 const path = require('path');
 const { execFileSync, spawnSync } = require('child_process');
 const { scanText, scanPaths } = require('../src/scan');
@@ -178,6 +180,38 @@ test('CLI: rule selection and skipping control reports and exit codes', () => {
   assert.deepStrictEqual(JSON.parse(suppressed.stdout).findings, []);
 
   assert.strictEqual(run('--skip-rule', '--strict').status, 2);
+});
+
+test('CLI: config defaults can be overridden and bad config is reported', (t) => {
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), 'htmx4-config-'));
+  t.after(() => fs.rmSync(cwd, { recursive: true, force: true }));
+  const bin = path.join(__dirname, '..', 'bin', 'htmx4-check.js');
+  const run = (...options) => spawnSync(process.execPath, [bin, '--format=json', ...options], { cwd, encoding: 'utf8' });
+  const config = path.join(cwd, '.htmx4-check.json');
+  fs.writeFileSync(path.join(cwd, 'generated.html'), '<div hx-disable></div>');
+  fs.writeFileSync(path.join(cwd, 'source.html'), '<div hx-get="/"></div><div hx-target="#out"></div>');
+  fs.writeFileSync(config, JSON.stringify({ exclude: ['generated.html'], compat: false, strict: true, quiet: true }));
+
+  const strict = run();
+  assert.strictEqual(strict.status, 1, strict.stderr);
+  assert.deepStrictEqual(JSON.parse(strict.stdout).findings.map(({ file, id }) => [file, id]), [
+    ['source.html', 'inherit/hx-target'],
+  ]);
+
+  const compat = run('--compat');
+  assert.strictEqual(compat.status, 0, compat.stderr);
+  assert.deepStrictEqual(JSON.parse(compat.stdout).findings, []);
+
+  const excluded = run('--exclude', 'source.html');
+  assert.strictEqual(excluded.status, 1, excluded.stderr);
+  assert.deepStrictEqual(JSON.parse(excluded.stdout).findings.map(({ file, id }) => [file, id]), [
+    ['generated.html', 'attr/hx-disable'],
+  ]);
+
+  fs.writeFileSync(config, '{"strict":"true"}');
+  const invalid = run();
+  assert.strictEqual(invalid.status, 2);
+  assert.match(invalid.stderr, /\.htmx4-check\.json: strict must be a boolean/);
 });
 
 test('vendored htmx copies are skipped, user files named htmx-* are not', () => {
