@@ -49,8 +49,14 @@ htmx 4 syntax, a bare `hx-disable` is a warning unless the file also has
 --compat                    you load htmx-2-compat: what it restores becomes info
 --strict                    exit 1 on warnings too
 --exclude <substring>       skip paths (repeatable)
+--rule <id>                  report only selected rule IDs (repeatable)
+--skip-rule <id>             omit selected rule IDs (repeatable)
 --quiet                     hide info
 ```
+
+Copy rule IDs from `--format json` or the bracketed IDs in text output. For example,
+`htmx4-check templates/ --rule attr/hx-disable --rule attr/hx-disabled-elt`
+shows only the two rename rules. If an ID is both selected and skipped, skipping takes precedence.
 
 Ignore a line with a comment containing `htmx4-check-ignore`, the next line with `htmx4-check-ignore-next-line`, a whole file with `htmx4-check-disable-file`. `node_modules`, build folders and vendored copies of htmx are skipped.
 

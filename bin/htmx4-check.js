@@ -14,6 +14,8 @@ Options:
   --compat                     You load the htmx-2-compat extension: findings it covers become info
   --strict                     Exit with 1 on warnings too (default: only on errors)
   --exclude <substring>        Skip paths containing this text (repeatable)
+  --rule <id>                   Only report this rule (repeatable)
+  --skip-rule <id>              Suppress this rule (repeatable)
   --quiet                      Hide info findings
   -h, --help                   Show this help
 
@@ -22,7 +24,7 @@ Silence a line with a comment containing "htmx4-check-ignore", the next line wit
 Guide: ${R.GUIDE}`;
 
 function parseArgs(argv) {
-  const o = { paths: [], format: 'text', compat: false, strict: false, exclude: [], quiet: false };
+  const o = { paths: [], format: 'text', compat: false, strict: false, exclude: [], rules: [], skipRules: [], quiet: false };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '-h' || a === '--help') o.help = true;
@@ -33,6 +35,13 @@ function parseArgs(argv) {
     else if (a === '--quiet') o.quiet = true;
     else if (a === '--exclude') o.exclude.push(argv[++i]);
     else if (a.startsWith('--exclude=')) o.exclude.push(a.slice(10));
+    else if (a === '--rule' || a.startsWith('--rule=') || a === '--skip-rule' || a.startsWith('--skip-rule=')) {
+      const equals = a.indexOf('=');
+      const option = equals === -1 ? a : a.slice(0, equals);
+      const id = equals === -1 ? argv[++i] : a.slice(equals + 1);
+      if (!id || id.startsWith('-')) throw new Error(`${option} requires a rule ID`);
+      (option === '--rule' ? o.rules : o.skipRules).push(id);
+    }
     else if (a.startsWith('-')) throw new Error(`Unknown option ${a}`);
     else o.paths.push(a);
   }
@@ -88,7 +97,7 @@ function main(argv) {
   try { o = parseArgs(argv); } catch (e) { console.error(e.message); console.error(HELP); return 2; }
   if (o.help) { console.log(HELP); return 0; }
   let res;
-  try { res = scanPaths(o.paths, { exclude: o.exclude }); } catch (e) { console.error(`htmx4-check: ${e.message}`); return 2; }
+  try { res = scanPaths(o.paths, { exclude: o.exclude, rules: o.rules, skipRules: o.skipRules }); } catch (e) { console.error(`htmx4-check: ${e.message}`); return 2; }
   let findings = res.findings.map((f) => (o.compat && f.compat ? { ...f, severity: 'info', message: f.message + ' (covered by htmx-2-compat)' } : f));
   if (o.quiet) findings = findings.filter((f) => f.severity !== 'info');
   const count = { error: 0, warning: 0, info: 0 };
