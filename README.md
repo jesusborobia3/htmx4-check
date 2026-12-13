@@ -37,6 +37,21 @@ Ignore a line with a comment containing `htmx4-check-ignore`, the next line with
 
 Exit code: 1 if there are errors (or warnings with `--strict`), 2 on bad arguments.
 
+Set defaults in an optional `.htmx4-check.json` in the directory where you
+run the CLI:
+
+```json
+{
+  "exclude": ["generated/"],
+  "compat": false,
+  "strict": true,
+  "quiet": false
+}
+```
+
+All four keys are optional. CLI flags take precedence. When you pass one or
+more `--exclude` flags, that list replaces the configured exclusions.
+
 ## GitHub Action
 
 ```yaml

@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 'use strict';
+const fs = require('fs');
 const path = require('path');
 const { scanPaths } = require('../src/scan');
 const R = require('../src/rules');
@@ -20,6 +21,29 @@ Options:
 Silence a line with a comment containing "htmx4-check-ignore", the next line with
 "htmx4-check-ignore-next-line", or a whole file with "htmx4-check-disable-file".
 Guide: ${R.GUIDE}`;
+
+function readConfig() {
+  let text;
+  try {
+    text = fs.readFileSync('.htmx4-check.json', 'utf8');
+  } catch (error) {
+    if (error.code === 'ENOENT') return {};
+    throw error;
+  }
+  const config = JSON.parse(text);
+  if (!config || typeof config !== 'object' || Array.isArray(config)) {
+    throw new Error('expected an object');
+  }
+  if ('exclude' in config && (!Array.isArray(config.exclude) || config.exclude.some((entry) => typeof entry !== 'string'))) {
+    throw new Error('exclude must be an array of strings');
+  }
+  for (const option of ['compat', 'strict', 'quiet']) {
+    if (option in config && typeof config[option] !== 'boolean') {
+      throw new Error(`${option} must be a boolean`);
+    }
+  }
+  return config;
+}
 
 function parseArgs(argv) {
   const o = { paths: [], format: 'text', compat: false, strict: false, exclude: [], quiet: false };
@@ -87,6 +111,12 @@ function main(argv) {
   let o;
   try { o = parseArgs(argv); } catch (e) { console.error(e.message); console.error(HELP); return 2; }
   if (o.help) { console.log(HELP); return 0; }
+  let config;
+  try { config = readConfig(); } catch (e) { console.error(`htmx4-check: .htmx4-check.json: ${e.message}`); return 2; }
+  if (!o.exclude.length) o.exclude = config.exclude ?? [];
+  for (const option of ['compat', 'strict', 'quiet']) {
+    o[option] ||= config[option] ?? false;
+  }
   let res;
   try { res = scanPaths(o.paths, { exclude: o.exclude }); } catch (e) { console.error(`htmx4-check: ${e.message}`); return 2; }
   let findings = res.findings.map((f) => (o.compat && f.compat ? { ...f, severity: 'info', message: f.message + ' (covered by htmx-2-compat)' } : f));
