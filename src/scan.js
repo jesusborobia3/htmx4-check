@@ -269,22 +269,61 @@ function scanText(text, file = '<text>') {
   return findings.map((f) => ({ file, ...f }));
 }
 
+function gitignoreRules(root) {
+  let text;
+  try { text = fs.readFileSync(path.join(root, '.gitignore'), 'utf8'); } catch (error) {
+    if (error.code === 'ENOENT') return [];
+    throw error;
+  }
+
+  const rules = [];
+  for (const line of text.split(/\r?\n/)) {
+    let pattern = line.trimEnd();
+    if (!pattern || pattern.startsWith('#')) continue;
+    const negated = pattern.startsWith('!');
+    if (negated) pattern = pattern.slice(1);
+    if (pattern.startsWith('\\#') || pattern.startsWith('\\!')) pattern = pattern.slice(1);
+    const directory = pattern.endsWith('/');
+    if (directory) pattern = pattern.slice(0, -1);
+    if (!pattern) continue;
+    const anchored = pattern.includes('/');
+    if (pattern.startsWith('/')) pattern = pattern.slice(1);
+
+    const parts = pattern.split(/(\*\*\/|\*\*|\*|\?)/);
+    const glob = parts.map((part) => {
+      if (part === '**/') return '(?:.*/)?';
+      if (part === '**') return '.*';
+      if (part === '*') return '[^/]*';
+      if (part === '?') return '[^/]';
+      return esc(part);
+    }).join('');
+    const regex = new RegExp(`^${anchored ? '' : '(?:.*/)?'}${glob}$`);
+    rules.push({ regex, directory, negated });
+  }
+  return rules.reverse();
+}
+
 function* walk(root, opts = {}) {
   const stat = fs.statSync(root);
   if (stat.isFile()) { yield root; return; }
-  const entries = fs.readdirSync(root, { withFileTypes: true });
-  for (const e of entries) {
-    const p = path.join(root, e.name);
-    if (e.isDirectory()) {
-      if (SKIP_DIRS.has(e.name) || (opts.exclude || []).some((x) => p.includes(x))) continue;
-      yield* walk(p, opts);
-    } else if (e.isFile()) {
+
+  const rules = gitignoreRules(root);
+  function* walkDirectory(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
       if ((opts.exclude || []).some((x) => p.includes(x))) continue;
-      if (SKIP_FILE.test(p)) continue;
-      const ext = path.extname(e.name).toLowerCase();
-      if (EXTENSIONS.has(ext) || SPECIAL_FILES.has(e.name) || e.name.endsWith('.blade.php')) yield p;
+      const relative = path.relative(root, p).split(path.sep).join('/');
+      const rule = rules.find(({ regex, directory }) => (!directory || e.isDirectory()) && regex.test(relative));
+      if (rule && !rule.negated) continue;
+      if (e.isDirectory()) {
+        if (!SKIP_DIRS.has(e.name)) yield* walkDirectory(p);
+      } else if (e.isFile() && !SKIP_FILE.test(p)) {
+        const ext = path.extname(e.name).toLowerCase();
+        if (EXTENSIONS.has(ext) || SPECIAL_FILES.has(e.name) || e.name.endsWith('.blade.php')) yield p;
+      }
     }
   }
+  yield* walkDirectory(root);
 }
 
 function scanPaths(paths, opts = {}) {
