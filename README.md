@@ -18,9 +18,28 @@ No dependencies, Node 18+.
 | warning | attributes that htmx 2 inherited implicitly (`hx-target`, `hx-boost`, `hx-confirm`… on an element with no request attribute); `hx-inherit`, `hx-disinherit`, `hx-history`; removed events with no replacement; `htmx-ext-*` packages |
 | info | changed defaults (`defaultTimeout` is now 60 s), `hx-delete` no longer sending the form, CDN tags and `package.json` pinned to htmx 2 |
 
-The chained rename is the trap: `hx-disable` becomes `hx-ignore`, and `hx-disabled-elt` becomes `hx-disable`. Do them in that order. A search and replace in the other order breaks your app. In a file that already uses htmx 4 syntax (and has no `hx-disabled-elt` or htmx 2 CDN tag), a bare `hx-disable` is reported as a warning instead of an error.
-
 At the end it lists the changes that cannot be found line by line (`fetch()` instead of XHR, `HX-Trigger` format, and so on).
+
+## Rename `hx-disable` and `hx-disabled-elt` in order
+
+Before upgrading, run `htmx4-check` on your htmx 2 templates. It reports both attributes.
+On those templates, first rename `hx-disable` to `hx-ignore`. Then rename
+`hx-disabled-elt` to `hx-disable`. Reversing the order would also turn the
+new `hx-disable` attributes into `hx-ignore`.
+
+To preview the changes to a single htmx 2 template without editing it in place:
+
+```sh
+sed -E \
+  -e 's/(^|[[:space:]])(data-)?hx-disable([[:space:]=\/>]|$)/\1\2hx-ignore\3/g' \
+  -e 's/(^|[[:space:]])(data-)?hx-disabled-elt([[:space:]=\/>]|$)/\1\2hx-disable\3/g' \
+  templates/page.html > page.htmx4.html
+```
+
+Review the output before applying it, especially where attribute names also
+appear in comments, text or scripts. On templates that already use recognizable
+htmx 4 syntax, a bare `hx-disable` is a warning unless the file also has
+`hx-disabled-elt` or an htmx 2 CDN tag.
 
 ## Options
 
