@@ -87,6 +87,8 @@ table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;pad
 .st{padding:.1em .4em;border-radius:3px;white-space:nowrap}.ready{background:#d9f2d9}.dual{background:#eef3c8}.core{background:#d6e6fb}.breaks{background:#f7c6c6}
 .flag{color:#b00;font-size:85%}.nx{color:#06c;font-size:85%}.muted{color:#777}.e{color:#900}.w{color:#7a5a00}.g{color:#2a6a2a}
 button{margin:.1em;cursor:pointer}button.on{font-weight:bold}tr:target{outline:2px solid #36c}input{padding:.3em}code{font-size:90%}
+/* phones: one card per row instead of a table wider than the screen */
+@media (max-width:700px){thead{display:none}table,tbody,tr,td{display:block}tr[hidden]{display:none}tr{border-bottom:1px solid #8886;padding:.6em 0}td,td.n,td.num{border:0;padding:.1em 0;text-align:left;overflow-wrap:anywhere}td:empty{display:none}td:nth-child(2):not(:empty)::before{content:"Weekly downloads: ";font-size:85%;opacity:.7}td:nth-child(4):not(:empty)::before{content:"Peer htmx.org: ";font-size:85%;opacity:.7}td:nth-child(5):not(:empty)::before{content:"Hooks: ";font-size:85%;opacity:.7}td:nth-child(6):not(:empty)::before{content:"htmx 2 names: ";font-size:85%;opacity:.7}}
 </style></head><body>
 <h1>htmx 4 extension check</h1>
 <p>htmx 4 replaced the extension API: extensions now register with <code>htmx.registerExtension</code> and event hooks such as
@@ -104,7 +106,7 @@ Wrong row? <a href="${REPO}/issues">Open an issue</a>. · <a href="feed.xml">RSS
 ${guideLine ? '<br>' + guideLine : ''}</small></p>
 ${recent ? `<h2>Recent changes</h2><ul>${recent}</ul>` : ''}
 <p>${vbtn} <label><input id="sil" type="checkbox"> only "peer admits 4"</label>
-<input id="q" type="search" placeholder="Filter by name"></p>
+<input id="q" type="search" placeholder="Filter by name" aria-label="Filter by name"></p>
 <table><thead><tr><th>Extension</th><th>Weekly</th><th>Verdict</th><th>Peer htmx.org</th><th>Hooks</th><th>htmx 2 names in the code</th></tr></thead>
 <tbody>
 ${exts.map(row).join('\n')}
