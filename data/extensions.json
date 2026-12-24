@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:36:10.407Z",
+ "generated": "2026-12-24T14:12:13.535Z",
  "target": "4.0.2",
  "htmxLatest": "2.0.11",
  "knownHooks": [
@@ -73,32 +73,32 @@
  "source": "npm search (htmx-ext, keywords htmx / htmx-extension / htmx-ext, \"htmx extension\"), packages that call defineExtension or registerExtension, sorted by weekly downloads; latest version, plus the newest pre-release if it is ahead",
  "summary": {
   "extensions": 96,
-  "weekly": 92337,
+  "weekly": 79972,
   "byVerdict": {
    "core": {
     "count": 4,
-    "weekly": 51159
+    "weekly": 39288
    },
    "breaks": {
-    "count": 72,
-    "weekly": 38244
+    "count": 71,
+    "weekly": 36865
    },
    "ready": {
     "count": 10,
-    "weekly": 2192
+    "weekly": 3195
    },
    "dual": {
-    "count": 10,
-    "weekly": 742
+    "count": 11,
+    "weekly": 624
    }
   }
  },
  "skipped": {
-  "not an extension": 238
+  "not an extension": 244
  },
  "extensions": [
   {
-   "weekly": 19700,
+   "weekly": 15314,
    "name": "htmx-ext-sse",
    "version": "2.2.4",
    "published": "2025-10-18T03:35:16.479Z",
@@ -140,7 +140,7 @@
    }
   },
   {
-   "weekly": 14137,
+   "weekly": 11489,
    "name": "htmx-ext-ws",
    "version": "2.0.4",
    "published": "2025-10-18T03:35:18.425Z",
@@ -202,7 +202,7 @@
    }
   },
   {
-   "weekly": 10592,
+   "weekly": 10004,
    "name": "htmx-ext-response-targets",
    "version": "2.0.4",
    "published": "2025-10-18T03:35:11.721Z",
@@ -232,7 +232,7 @@
    ]
   },
   {
-   "weekly": 9624,
+   "weekly": 7432,
    "name": "htmx-ext-preload",
    "version": "2.1.2",
    "published": "2025-10-18T03:35:07.694Z",
@@ -273,106 +273,7 @@
    }
   },
   {
-   "weekly": 7698,
-   "name": "htmx-ext-head-support",
-   "version": "2.0.5",
-   "published": "2025-10-18T03:34:45.025Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "core",
-   "api": "v2",
-   "extNames": [
-    "head-support"
-   ],
-   "v2Hooks": [],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 6,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/head-support.esm.js",
-     "line": 118
-    },
-    {
-     "id": "event/historyRestore",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/head-support.esm.js",
-     "line": 128
-    }
-   ],
-   "core": {
-    "ext": "hx-head",
-    "url": "https://four.htmx.org/extensions/hx-head"
-   }
-  },
-  {
-   "weekly": 4245,
-   "name": "htmx-ext-json-enc",
-   "version": "2.0.3",
-   "published": "2025-10-18T03:34:52.237Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "json-enc"
-   ],
-   "v2Hooks": [
-    "onEvent",
-    "encodeParameters"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 6,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "attr/hx-vars",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/json-enc.esm.js",
-     "line": 32
-    },
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/json-enc.esm.js",
-     "line": 10
-    }
-   ]
-  },
-  {
-   "weekly": 3822,
-   "name": "htmx-ext-debug",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:34:38.724Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "debug"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 3723,
+   "weekly": 5549,
    "name": "htmx-ext-loading-states",
    "version": "2.0.2",
    "published": "2025-10-18T03:34:54.322Z",
@@ -416,30 +317,84 @@
    ]
   },
   {
-   "weekly": 3360,
-   "name": "htmx-ext-alpine-morph",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:34:28.681Z",
+   "weekly": 5053,
+   "name": "htmx-ext-head-support",
+   "version": "2.0.5",
+   "published": "2025-10-18T03:34:45.025Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "core",
+   "api": "v2",
+   "extNames": [
+    "head-support"
+   ],
+   "v2Hooks": [],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 6,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/head-support.esm.js",
+     "line": 118
+    },
+    {
+     "id": "event/historyRestore",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/head-support.esm.js",
+     "line": 128
+    }
+   ],
+   "core": {
+    "ext": "hx-head",
+    "url": "https://four.htmx.org/extensions/hx-head"
+   }
+  },
+  {
+   "weekly": 4434,
+   "name": "htmx-ext-json-enc",
+   "version": "2.0.3",
+   "published": "2025-10-18T03:34:52.237Z",
    "repository": "https://github.com/bigskysoftware/htmx-extensions",
    "peerRange": null,
    "peerAdmits4": null,
    "verdict": "breaks",
    "api": "v2",
    "extNames": [
-    "alpine-morph"
+    "json-enc"
    ],
    "v2Hooks": [
-    "isInlineSwap",
-    "handleSwap"
+    "onEvent",
+    "encodeParameters"
    ],
    "v4Hooks": [],
    "unknownHooks": [],
-   "errors": 0,
+   "errors": 6,
    "warnings": 0,
-   "rules": []
+   "rules": [
+    {
+     "id": "attr/hx-vars",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/json-enc.esm.js",
+     "line": 32
+    },
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/json-enc.esm.js",
+     "line": 10
+    }
+   ]
   },
   {
-   "weekly": 2734,
+   "weekly": 4365,
    "name": "htmx-ext-morphdom-swap",
    "version": "2.0.2",
    "published": "2025-10-18T03:34:58.901Z",
@@ -462,47 +417,55 @@
    "rules": []
   },
   {
-   "weekly": 1853,
-   "name": "htmx-ext-include-vals",
+   "weekly": 3509,
+   "name": "htmx-ext-alpine-morph",
    "version": "2.0.2",
-   "published": "2025-10-18T03:34:50.114Z",
+   "published": "2025-10-18T03:34:28.681Z",
    "repository": "https://github.com/bigskysoftware/htmx-extensions",
    "peerRange": null,
    "peerAdmits4": null,
    "verdict": "breaks",
    "api": "v2",
    "extNames": [
-    "include-vals"
+    "alpine-morph"
+   ],
+   "v2Hooks": [
+    "isInlineSwap",
+    "handleSwap"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 1828,
+   "name": "htmx-ext-debug",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:34:38.724Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "debug"
    ],
    "v2Hooks": [
     "onEvent"
    ],
    "v4Hooks": [],
    "unknownHooks": [],
-   "errors": 6,
+   "errors": 0,
    "warnings": 0,
-   "rules": [
-    {
-     "id": "api/closest",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/include-vals.esm.js",
-     "line": 15
-    },
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/include-vals.esm.js",
-     "line": 14
-    }
-   ]
+   "rules": []
   },
   {
-   "weekly": 1100,
+   "weekly": 1683,
    "name": "@ti-engine/web-framework",
-   "version": "1.66.0",
-   "published": "2026-12-16T19:45:49.849Z",
+   "version": "1.66.1",
+   "published": "2026-12-18T13:55:47.614Z",
    "repository": "https://github.com/Belleal/ti-engine",
    "peerRange": null,
    "peerAdmits4": null,
@@ -522,33 +485,10 @@
    "rules": []
   },
   {
-   "weekly": 1043,
-   "name": "htmx-ext-multi-swap",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:35:01.080Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "multi-swap"
-   ],
-   "v2Hooks": [
-    "isInlineSwap",
-    "handleSwap"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 903,
+   "weekly": 1267,
    "name": "@betterportal/theme-runtime",
-   "version": "11.0.24",
-   "published": "2026-12-03T02:34:30.856Z",
+   "version": "12.0.0",
+   "published": "2026-12-24T01:42:39.069Z",
    "repository": "https://github.com/BetterCorp/BetterPortal",
    "peerRange": null,
    "peerAdmits4": null,
@@ -585,7 +525,104 @@
    ]
   },
   {
-   "weekly": 765,
+   "weekly": 792,
+   "name": "htmx-ext-multi-swap",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:35:01.080Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "multi-swap"
+   ],
+   "v2Hooks": [
+    "isInlineSwap",
+    "handleSwap"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 570,
+   "name": "htmx-ext-ajax-header",
+   "version": "2.0.3",
+   "published": "2025-10-18T03:34:26.474Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "ajax-header"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 3,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "ajax-header.js",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "weekly": 467,
+   "name": "htmx-select",
+   "version": "2.3.0",
+   "published": "2026-12-11T23:47:50.066Z",
+   "repository": "https://github.com/bkuhlmann/htmx-select",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "ready",
+   "api": "v4",
+   "extNames": [
+    "select"
+   ],
+   "v2Hooks": [],
+   "v4Hooks": [
+    "htmx_config_request"
+   ],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 429,
+   "name": "htmx-remove",
+   "version": "4.2.0",
+   "published": "2026-10-23T14:48:05.019Z",
+   "repository": "https://github.com/bkuhlmann/htmx-remove",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "ready",
+   "api": "v4",
+   "extNames": [
+    "remove"
+   ],
+   "v2Hooks": [],
+   "v4Hooks": [
+    "htmx_after_process"
+   ],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 326,
    "name": "@ablogcms/htmx",
    "version": "3.2.45",
    "published": "2026-12-14T10:57:53.588Z",
@@ -635,7 +672,55 @@
    }
   },
   {
-   "weekly": 534,
+   "weekly": 288,
+   "name": "flux-htmx",
+   "version": "2.2.14",
+   "published": "2026-09-14T16:57:14.033Z",
+   "repository": "https://github.com/masudranaxpert/flux-htmx",
+   "peerRange": "^4.0.0-beta6",
+   "peerAdmits4": true,
+   "verdict": "ready",
+   "api": "v4",
+   "extNames": [],
+   "v2Hooks": [],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 4,
+   "rules": [
+    {
+     "id": "attr/hx-disable",
+     "severity": "warning",
+     "count": 4,
+     "file": "dist/flux.full.iife.js",
+     "line": 1
+    }
+   ]
+  },
+  {
+   "weekly": 244,
+   "name": "htmx-ext-restored",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:35:13.947Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "restored"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 242,
    "name": "hx-basecoat-compat",
    "version": "1.2.0",
    "published": "2026-12-16T16:33:18.506Z",
@@ -660,17 +745,65 @@
    "rules": []
   },
   {
-   "weekly": 512,
-   "name": "htmx-ext-ajax-header",
-   "version": "2.0.3",
-   "published": "2025-10-18T03:34:26.474Z",
+   "weekly": 218,
+   "name": "htmx-ext-form-json",
+   "version": "1.1.0",
+   "published": "2026-10-12T23:03:30.795Z",
+   "repository": "https://github.com/xehrad/form-json",
+   "peerRange": "^2.0.4",
+   "peerAdmits4": false,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [
+    "form-json"
+   ],
+   "v2Hooks": [
+    "onEvent",
+    "encodeParameters"
+   ],
+   "v4Hooks": [
+    "htmx_before_request",
+    "htmx_config_request"
+   ],
+   "unknownHooks": [],
+   "errors": 15,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 10,
+     "file": "form-json-v4.js",
+     "line": 1
+    },
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "form-json.esm.js",
+     "line": 20
+    },
+    {
+     "id": "attr/hx-vars",
+     "severity": "error",
+     "count": 2,
+     "file": "form-json.esm.js",
+     "line": 111
+    }
+   ]
+  },
+  {
+   "weekly": 213,
+   "name": "htmx-ext-path-params",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:35:05.442Z",
    "repository": "https://github.com/bigskysoftware/htmx-extensions",
    "peerRange": null,
    "peerAdmits4": null,
    "verdict": "breaks",
    "api": "v2",
    "extNames": [
-    "ajax-header"
+    "path-params"
    ],
    "v2Hooks": [
     "onEvent"
@@ -684,43 +817,13 @@
      "id": "event/configRequest",
      "severity": "error",
      "count": 3,
-     "file": "ajax-header.js",
-     "line": 4
+     "file": "dist/path-params.esm.js",
+     "line": 5
     }
    ]
   },
   {
-   "weekly": 459,
-   "name": "htmx-ext-remove-me",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:35:09.916Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "remove-me"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 3,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/remove-me.esm.js",
-     "line": 14
-    }
-   ]
-  },
-  {
-   "weekly": 443,
+   "weekly": 213,
    "name": "htmxskyjs",
    "version": "1.0.57",
    "published": "2024-05-24T11:54:33.748Z",
@@ -825,7 +928,192 @@
    ]
   },
   {
-   "weekly": 309,
+   "weekly": 211,
+   "name": "htmx-ext-remove-me",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:35:09.916Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "remove-me"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 3,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/remove-me.esm.js",
+     "line": 14
+    }
+   ]
+  },
+  {
+   "weekly": 207,
+   "name": "htmx-ext-client-side-templates",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:34:36.423Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "client-side-templates"
+   ],
+   "v2Hooks": [
+    "transformResponse"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 21,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "api/closest",
+     "severity": "error",
+     "count": 21,
+     "file": "client-side-templates.js",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "weekly": 205,
+   "name": "htmx-slide",
+   "version": "0.8.1",
+   "published": "2026-10-23T14:43:59.734Z",
+   "repository": "https://github.com/bkuhlmann/htmx-slide",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "ready",
+   "api": "v4",
+   "extNames": [
+    "slide"
+   ],
+   "v2Hooks": [],
+   "v4Hooks": [
+    "htmx_after_init",
+    "htmx_before_swap"
+   ],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 191,
+   "name": "htmx-ext-include-vals",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:34:50.114Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "include-vals"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 6,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "api/closest",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/include-vals.esm.js",
+     "line": 15
+    },
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/include-vals.esm.js",
+     "line": 14
+    }
+   ]
+  },
+  {
+   "weekly": 172,
+   "name": "hx-stream",
+   "version": "0.2.5",
+   "published": "2026-06-02T00:47:27.243Z",
+   "repository": "https://github.com/AjaniBilby/hx-stream",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "hx-stream"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "client.js",
+     "line": 10
+    }
+   ]
+  },
+  {
+   "weekly": 166,
+   "name": "@jalexsocial/rizzy",
+   "version": "5.4.0",
+   "published": "2026-06-09T14:47:30.541Z",
+   "repository": "https://github.com/jalexsocial/rizzy",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "ready",
+   "api": "v4",
+   "extNames": [
+    "rizzy-nonce",
+    "rizzy-streaming"
+   ],
+   "v2Hooks": [],
+   "v4Hooks": [
+    "htmx_after_request",
+    "htmx_after_swap",
+    "htmx_before_cleanup",
+    "htmx_before_request",
+    "htmx_before_response",
+    "htmx_config_request",
+    "htmx_confirm"
+   ],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": [],
+   "preview": {
+    "tag": "next",
+    "version": "6.0.0-preview.4",
+    "api": null,
+    "verdict": null
+   }
+  },
+  {
+   "weekly": 166,
    "name": "@lokascript/htmx-adapter",
    "version": "7.6.0",
    "published": "2026-11-10T21:10:47.556Z",
@@ -862,80 +1150,7 @@
    ]
   },
   {
-   "weekly": 295,
-   "name": "htmx-booster-pack",
-   "version": "1.3.0",
-   "published": "2026-12-08T17:24:15.662Z",
-   "repository": "https://github.com/croxton/htmx-booster-pack",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [],
-   "v2Hooks": [
-    "onEvent",
-    "transformResponse"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 287,
-   "name": "htmx-ext-restored",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:35:13.947Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "restored"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 279,
-   "name": "htmx-ext-path-params",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:35:05.442Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "path-params"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 3,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/path-params.esm.js",
-     "line": 5
-    }
-   ]
-  },
-  {
-   "weekly": 259,
+   "weekly": 151,
    "name": "htmx-json",
    "version": "1.9.6",
    "published": "2025-09-15T12:29:20.191Z",
@@ -959,160 +1174,7 @@
    "rules": []
   },
   {
-   "weekly": 241,
-   "name": "htmx-remove",
-   "version": "4.2.0",
-   "published": "2026-10-23T14:48:05.019Z",
-   "repository": "https://github.com/bkuhlmann/htmx-remove",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "ready",
-   "api": "v4",
-   "extNames": [
-    "remove"
-   ],
-   "v2Hooks": [],
-   "v4Hooks": [
-    "htmx_after_process"
-   ],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 230,
-   "name": "@maravilla-labs/htmx-ext-title",
-   "version": "1.0.0",
-   "published": "2026-01-14T16:17:20.165Z",
-   "repository": "https://github.com/maravilla-labs/htmx-ext-title",
-   "peerRange": ">=2.0.0",
-   "peerAdmits4": true,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "title"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 2,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterRequest",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/title.cjs",
-     "line": 29
-    }
-   ]
-  },
-  {
-   "weekly": 188,
-   "name": "htmx-ext-form-json",
-   "version": "1.1.0",
-   "published": "2026-10-12T23:03:30.795Z",
-   "repository": "https://github.com/xehrad/form-json",
-   "peerRange": "^2.0.4",
-   "peerAdmits4": false,
-   "verdict": "dual",
-   "api": "both",
-   "extNames": [
-    "form-json"
-   ],
-   "v2Hooks": [
-    "onEvent",
-    "encodeParameters"
-   ],
-   "v4Hooks": [
-    "htmx_before_request",
-    "htmx_config_request"
-   ],
-   "unknownHooks": [],
-   "errors": 15,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 10,
-     "file": "form-json-v4.js",
-     "line": 1
-    },
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "form-json.esm.js",
-     "line": 20
-    },
-    {
-     "id": "attr/hx-vars",
-     "severity": "error",
-     "count": 2,
-     "file": "form-json.esm.js",
-     "line": 111
-    }
-   ]
-  },
-  {
-   "weekly": 187,
-   "name": "htmx-ext-client-side-templates",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:34:36.423Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "client-side-templates"
-   ],
-   "v2Hooks": [
-    "transformResponse"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 21,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "api/closest",
-     "severity": "error",
-     "count": 21,
-     "file": "client-side-templates.js",
-     "line": 4
-    }
-   ]
-  },
-  {
-   "weekly": 160,
-   "name": "htmx-slide",
-   "version": "0.8.1",
-   "published": "2026-10-23T14:43:59.734Z",
-   "repository": "https://github.com/bkuhlmann/htmx-slide",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "ready",
-   "api": "v4",
-   "extNames": [
-    "slide"
-   ],
-   "v2Hooks": [],
-   "v4Hooks": [
-    "htmx_after_init",
-    "htmx_before_swap"
-   ],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 149,
+   "weekly": 128,
    "name": "htmx-ext-class-tools",
    "version": "2.0.3",
    "published": "2025-10-18T03:34:33.459Z",
@@ -1142,17 +1204,456 @@
    ]
   },
   {
-   "weekly": 124,
-   "name": "hx-stream",
-   "version": "0.2.5",
-   "published": "2026-06-02T00:47:27.243Z",
-   "repository": "https://github.com/AjaniBilby/hx-stream",
+   "weekly": 122,
+   "name": "hx-keep",
+   "version": "1.1.1",
+   "published": "2025-05-08T08:26:00.860Z",
+   "repository": "https://github.com/AjaniBilby/hx-keep",
    "peerRange": null,
    "peerAdmits4": null,
    "verdict": "breaks",
    "api": "v2",
    "extNames": [
-    "hx-stream"
+    "hx-keep"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 3,
+   "warnings": 3,
+   "rules": [
+    {
+     "id": "attr/hx-history",
+     "severity": "warning",
+     "count": 3,
+     "file": "dist/index.js",
+     "line": 55
+    },
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/index.js",
+     "line": 10
+    },
+    {
+     "id": "event/afterRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/index.js",
+     "line": 33
+    },
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/index.js",
+     "line": 40
+    }
+   ]
+  },
+  {
+   "weekly": 96,
+   "name": "@maravilla-labs/htmx-ext-title",
+   "version": "1.0.0",
+   "published": "2026-01-14T16:17:20.165Z",
+   "repository": "https://github.com/maravilla-labs/htmx-ext-title",
+   "peerRange": ">=2.0.0",
+   "peerAdmits4": true,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "title"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 2,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterRequest",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/title.cjs",
+     "line": 29
+    }
+   ]
+  },
+  {
+   "weekly": 84,
+   "name": "htmx-ext-event-header",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:34:42.862Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "event-header"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 3,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/event-header.esm.js",
+     "line": 31
+    }
+   ]
+  },
+  {
+   "weekly": 82,
+   "name": "hx-mirror",
+   "version": "1.0.6",
+   "published": "2025-08-09T11:04:30.175Z",
+   "repository": "https://github.com/hyperbricks/hx-mirror",
+   "peerRange": "^2.0.6",
+   "peerAdmits4": false,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "mirror"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 12,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/oobAfterSwap",
+     "severity": "error",
+     "count": 8,
+     "file": "dist/hx-mirror.cjs.js",
+     "line": 1
+    },
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 4,
+     "file": "dist/hx-mirror.cjs.js",
+     "line": 1
+    }
+   ]
+  },
+  {
+   "weekly": 77,
+   "name": "htmx-ext-disable-element",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:34:40.808Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "disable-element"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 6,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "disable-element.js",
+     "line": 14
+    },
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "disable-element.js",
+     "line": 12
+    }
+   ]
+  },
+  {
+   "weekly": 70,
+   "name": "htmx-ext-path-deps",
+   "version": "2.0.2",
+   "published": "2025-10-18T03:35:03.246Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "path-deps"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 3,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeOnLoad",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/path-deps.esm.js",
+     "line": 39
+    }
+   ]
+  },
+  {
+   "weekly": 68,
+   "name": "hx-optimistic",
+   "version": "1.0.11",
+   "published": "2025-08-28T21:08:19.724Z",
+   "repository": "https://github.com/lorenseanstewart/hx-optimistic",
+   "peerRange": "^1.9.0",
+   "peerAdmits4": false,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "optimistic"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 6,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "hx-optimistic.js",
+     "line": 230
+    },
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "hx-optimistic.js",
+     "line": 226
+    },
+    {
+     "id": "event/responseError",
+     "severity": "error",
+     "count": 1,
+     "file": "hx-optimistic.js",
+     "line": 228
+    },
+    {
+     "id": "event/sendError",
+     "severity": "error",
+     "count": 1,
+     "file": "hx-optimistic.js",
+     "line": 228
+    },
+    {
+     "id": "event/swapError",
+     "severity": "error",
+     "count": 1,
+     "file": "hx-optimistic.js",
+     "line": 228
+    },
+    {
+     "id": "event/timeout",
+     "severity": "error",
+     "count": 1,
+     "file": "hx-optimistic.js",
+     "line": 228
+    }
+   ]
+  },
+  {
+   "weekly": 67,
+   "name": "htmx-echarts",
+   "version": "0.2.0",
+   "published": "2026-04-19T20:34:03.513Z",
+   "repository": null,
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "echarts"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 3,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeCleanupElement",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/htmx-echarts.js",
+     "line": 135
+    },
+    {
+     "id": "event/historyRestore",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/htmx-echarts.js",
+     "line": 132
+    },
+    {
+     "id": "event/load",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/htmx-echarts.js",
+     "line": 131
+    }
+   ],
+   "preview": {
+    "tag": "beta",
+    "version": "4.0.0-beta5",
+    "api": "v4",
+    "verdict": "ready"
+   }
+  },
+  {
+   "weekly": 67,
+   "name": "hx-prep",
+   "version": "1.0.0",
+   "published": "2025-05-11T08:13:13.353Z",
+   "repository": "https://github.com/AjaniBilby/hx-prep",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "hx-prep"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 2,
+   "warnings": 1,
+   "rules": [
+    {
+     "id": "attr/hx-history",
+     "severity": "warning",
+     "count": 1,
+     "file": "dist/index.js",
+     "line": 56
+    },
+    {
+     "id": "event/beforeProcessNode",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/index.js",
+     "line": 21
+    },
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/index.js",
+     "line": 27
+    }
+   ]
+  },
+  {
+   "weekly": 64,
+   "name": "hx-ext-amz-content-sha256",
+   "version": "1.0.12",
+   "published": "2026-02-18T09:31:27.849Z",
+   "repository": "https://github.com/felipegenef/amz-content-sha256",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "amz-content-sha256"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 2,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 2,
+     "file": "main.js",
+     "line": 174
+    }
+   ]
+  },
+  {
+   "weekly": 63,
+   "name": "htmx-client-routes",
+   "version": "2.0.0",
+   "published": "2026-07-11T09:54:30.783Z",
+   "repository": null,
+   "peerRange": ">=4.0.0-beta.5 <5",
+   "peerAdmits4": true,
+   "verdict": "ready",
+   "api": "v4",
+   "extNames": [
+    "client-routes"
+   ],
+   "v2Hooks": [],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 4,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.js",
+     "line": 208
+    },
+    {
+     "id": "event/load",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.js",
+     "line": 209
+    }
+   ]
+  },
+  {
+   "weekly": 60,
+   "name": "@muscara/htmx-jsonata",
+   "version": "0.1.1",
+   "published": "2026-01-26T20:12:13.891Z",
+   "repository": "https://github.com/kevinmuscara/htmx-jsonata",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "jsonata"
    ],
    "v2Hooks": [
     "onEvent"
@@ -1163,51 +1664,88 @@
    "warnings": 0,
    "rules": [
     {
-     "id": "event/beforeRequest",
+     "id": "event/afterProcessNode",
      "severity": "error",
      "count": 1,
-     "file": "client.js",
-     "line": 10
+     "file": "htmx-jsonata.js",
+     "line": 12
     }
    ]
   },
   {
-   "weekly": 117,
-   "name": "@jalexsocial/rizzy",
-   "version": "5.4.0",
-   "published": "2026-06-09T14:47:30.541Z",
-   "repository": "https://github.com/jalexsocial/rizzy",
+   "weekly": 57,
+   "name": "htmx-sqlite",
+   "version": "1.9.3",
+   "published": "2025-01-26T18:35:46.210Z",
+   "repository": "https://github.com/jyrimatti/htmx-sqlite",
    "peerRange": null,
    "peerAdmits4": null,
-   "verdict": "ready",
-   "api": "v4",
+   "verdict": "breaks",
+   "api": "v2",
    "extNames": [
-    "rizzy-nonce",
-    "rizzy-streaming"
+    "sqlite"
    ],
-   "v2Hooks": [],
-   "v4Hooks": [
-    "htmx_after_request",
-    "htmx_after_swap",
-    "htmx_before_cleanup",
-    "htmx_before_request",
-    "htmx_before_response",
-    "htmx_config_request",
-    "htmx_confirm"
+   "v2Hooks": [
+    "onEvent"
    ],
+   "v4Hooks": [],
    "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": [],
-   "preview": {
-    "tag": "next",
-    "version": "6.0.0-preview.4",
-    "api": null,
-    "verdict": null
-   }
+   "errors": 18,
+   "warnings": 4,
+   "rules": [
+    {
+     "id": "api/closest",
+     "severity": "error",
+     "count": 6,
+     "file": "dist/sqlite.js",
+     "line": 54
+    },
+    {
+     "id": "attr/hx-request",
+     "severity": "error",
+     "count": 6,
+     "file": "dist/sqlite.js",
+     "line": 84
+    },
+    {
+     "id": "event/beforeCleanupElement",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/sqlite.js",
+     "line": 102
+    },
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/sqlite.js",
+     "line": 27
+    },
+    {
+     "id": "event/xhr:loadend",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/sqlite.js",
+     "line": 129
+    },
+    {
+     "id": "event/xhr:loadstart",
+     "severity": "warning",
+     "count": 2,
+     "file": "dist/sqlite.js",
+     "line": 119
+    },
+    {
+     "id": "event/xhr:progress",
+     "severity": "warning",
+     "count": 2,
+     "file": "dist/sqlite.js",
+     "line": 127
+    }
+   ]
   },
   {
-   "weekly": 114,
+   "weekly": 57,
    "name": "htmx-sync-css",
    "version": "1.0.4",
    "published": "2023-07-22T16:53:53.477Z",
@@ -1290,106 +1828,19 @@
    ]
   },
   {
-   "weekly": 107,
-   "name": "flux-htmx",
-   "version": "2.2.14",
-   "published": "2026-09-14T16:57:14.033Z",
-   "repository": "https://github.com/masudranaxpert/flux-htmx",
-   "peerRange": "^4.0.0-beta6",
-   "peerAdmits4": true,
-   "verdict": "ready",
-   "api": "v4",
-   "extNames": [],
-   "v2Hooks": [],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 4,
-   "rules": [
-    {
-     "id": "attr/hx-disable",
-     "severity": "warning",
-     "count": 4,
-     "file": "dist/flux.full.iife.js",
-     "line": 1
-    }
-   ]
-  },
-  {
-   "weekly": 101,
-   "name": "hx-ext-amz-content-sha256",
-   "version": "1.0.12",
-   "published": "2026-02-18T09:31:27.849Z",
-   "repository": "https://github.com/felipegenef/amz-content-sha256",
+   "weekly": 56,
+   "name": "htmx-ext-alpine-interop",
+   "version": "1.1.0",
+   "published": "2025-10-23T18:10:31.787Z",
+   "repository": "https://github.com/fchtngr/htmx-ext-alpine-interop",
    "peerRange": null,
    "peerAdmits4": null,
    "verdict": "breaks",
    "api": "v2",
    "extNames": [
-    "amz-content-sha256"
+    "alpine-interop"
    ],
    "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 2,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 2,
-     "file": "main.js",
-     "line": 174
-    }
-   ]
-  },
-  {
-   "weekly": 88,
-   "name": "@muscara/htmx-jsonata",
-   "version": "0.1.1",
-   "published": "2026-01-26T20:12:13.891Z",
-   "repository": "https://github.com/kevinmuscara/htmx-jsonata",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "jsonata"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 1,
-     "file": "htmx-jsonata.js",
-     "line": 12
-    }
-   ]
-  },
-  {
-   "weekly": 75,
-   "name": "htmx-serverless",
-   "version": "0.1.7",
-   "published": "2023-10-18T11:43:58.289Z",
-   "repository": "https://github.com/ernestmarcinko/htmx-serverless",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "serverless"
-   ],
-   "v2Hooks": [
-    "onEvent",
     "transformResponse"
    ],
    "v4Hooks": [],
@@ -1399,7 +1850,7 @@
    "rules": []
   },
   {
-   "weekly": 72,
+   "weekly": 54,
    "name": "aws-dora",
    "version": "0.0.9",
    "published": "2026-05-04T12:40:49.507Z",
@@ -1422,1225 +1873,17 @@
    "rules": []
   },
   {
-   "weekly": 67,
-   "name": "htmx-select",
-   "version": "2.3.0",
-   "published": "2026-12-11T23:47:50.066Z",
-   "repository": "https://github.com/bkuhlmann/htmx-select",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "ready",
-   "api": "v4",
-   "extNames": [
-    "select"
-   ],
-   "v2Hooks": [],
-   "v4Hooks": [
-    "htmx_config_request"
-   ],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 66,
-   "name": "htmx-route-announcer",
-   "version": "0.0.8",
-   "published": "2024-05-25T02:02:38.268Z",
-   "repository": null,
+   "weekly": 52,
+   "name": "htmx-serverless",
+   "version": "0.1.7",
+   "published": "2023-10-18T11:43:58.289Z",
+   "repository": "https://github.com/ernestmarcinko/htmx-serverless",
    "peerRange": null,
    "peerAdmits4": null,
    "verdict": "breaks",
    "api": "v2",
    "extNames": [
-    "route-announcer"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 64,
-   "name": "htmx-ext-disable-element",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:34:40.808Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "disable-element"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 6,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "disable-element.js",
-     "line": 14
-    },
-    {
-     "id": "event/beforeRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "disable-element.js",
-     "line": 12
-    }
-   ]
-  },
-  {
-   "weekly": 58,
-   "name": "@jop-software/hx-chart",
-   "version": "1.0.2",
-   "published": "2023-12-29T11:18:23.599Z",
-   "repository": "https://github.com/jop-software/hx-chart",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "hx-chart"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/hx-chart.umd.js",
-     "line": 1
-    }
-   ]
-  },
-  {
-   "weekly": 53,
-   "name": "@htmx/template-htmx-ext",
-   "version": "1.0.4",
-   "published": "2024-11-07T20:52:40.195Z",
-   "repository": "https://github.com/zeiss/template-htmx-ext",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "example"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 53,
-   "name": "htmx-echarts",
-   "version": "0.2.0",
-   "published": "2026-04-19T20:34:03.513Z",
-   "repository": null,
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "echarts"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 3,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeCleanupElement",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/htmx-echarts.js",
-     "line": 135
-    },
-    {
-     "id": "event/historyRestore",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/htmx-echarts.js",
-     "line": 132
-    },
-    {
-     "id": "event/load",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/htmx-echarts.js",
-     "line": 131
-    }
-   ],
-   "preview": {
-    "tag": "beta",
-    "version": "4.0.0-beta5",
-    "api": "v4",
-    "verdict": "ready"
-   }
-  },
-  {
-   "weekly": 50,
-   "name": "htmx-ext-no-cache",
-   "version": "1.0.2",
-   "published": "2024-05-27T13:14:07.976Z",
-   "repository": "https://github.com/craig-harman/htmx-ext-no-cache",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "no-cache"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 1,
-     "file": "no-cache.js",
-     "line": 4
-    }
-   ]
-  },
-  {
-   "weekly": 50,
-   "name": "hx-dataset-include",
-   "version": "0.0.6",
-   "published": "2024-06-19T21:21:33.728Z",
-   "repository": "https://github.com/sombriks/hx-dataset-include",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "hx-dataset-include"
-   ],
-   "v2Hooks": [
-    "encodeParameters"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 48,
-   "name": "htmx-ext-route-layout",
-   "version": "0.1.4",
-   "published": "2026-06-08T13:32:15.047Z",
-   "repository": "https://github.com/hsl0/htmx-ext-route-layout",
-   "peerRange": "^2.0.10",
-   "peerAdmits4": false,
-   "verdict": "dual",
-   "api": "both",
-   "extNames": [
-    "route-layout"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 48,
-   "name": "htmx-sqlite",
-   "version": "1.9.3",
-   "published": "2025-01-26T18:35:46.210Z",
-   "repository": "https://github.com/jyrimatti/htmx-sqlite",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "sqlite"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 18,
-   "warnings": 4,
-   "rules": [
-    {
-     "id": "api/closest",
-     "severity": "error",
-     "count": 6,
-     "file": "dist/sqlite.js",
-     "line": 54
-    },
-    {
-     "id": "attr/hx-request",
-     "severity": "error",
-     "count": 6,
-     "file": "dist/sqlite.js",
-     "line": 84
-    },
-    {
-     "id": "event/beforeCleanupElement",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/sqlite.js",
-     "line": 102
-    },
-    {
-     "id": "event/beforeRequest",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/sqlite.js",
-     "line": 27
-    },
-    {
-     "id": "event/xhr:loadend",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/sqlite.js",
-     "line": 129
-    },
-    {
-     "id": "event/xhr:loadstart",
-     "severity": "warning",
-     "count": 2,
-     "file": "dist/sqlite.js",
-     "line": 119
-    },
-    {
-     "id": "event/xhr:progress",
-     "severity": "warning",
-     "count": 2,
-     "file": "dist/sqlite.js",
-     "line": 127
-    }
-   ]
-  },
-  {
-   "weekly": 46,
-   "name": "htmx-persist-fields",
-   "version": "1.0.5",
-   "published": "2024-11-11T19:25:33.619Z",
-   "repository": "https://github.com/jyrimatti/htmx-persist-fields",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "persist-fields"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 10,
-   "warnings": 2,
-   "rules": [
-    {
-     "id": "api/closest",
-     "severity": "error",
-     "count": 6,
-     "file": "dist/persist-fields.js",
-     "line": 498
-    },
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/persist-fields.js",
-     "line": 97
-    },
-    {
-     "id": "config/disableSelector",
-     "severity": "warning",
-     "count": 2,
-     "file": "dist/persist-fields.js",
-     "line": 498
-    },
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/persist-fields.js",
-     "line": 554
-    }
-   ]
-  },
-  {
-   "weekly": 45,
-   "name": "hx-prep",
-   "version": "1.0.0",
-   "published": "2025-05-11T08:13:13.353Z",
-   "repository": "https://github.com/AjaniBilby/hx-prep",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "hx-prep"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 2,
-   "warnings": 1,
-   "rules": [
-    {
-     "id": "attr/hx-history",
-     "severity": "warning",
-     "count": 1,
-     "file": "dist/index.js",
-     "line": 56
-    },
-    {
-     "id": "event/beforeProcessNode",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/index.js",
-     "line": 21
-    },
-    {
-     "id": "event/beforeRequest",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/index.js",
-     "line": 27
-    }
-   ]
-  },
-  {
-   "weekly": 45,
-   "name": "hx-tomselect",
-   "version": "2.0.0",
-   "published": "2026-04-02T10:41:13.499Z",
-   "repository": "https://github.com/KiwiKid/hx-tomselect",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "dual",
-   "api": "both",
-   "extNames": [
-    "tomselect"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [
-    "htmx_after_init"
-   ],
-   "unknownHooks": [],
-   "errors": 5,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 3,
-     "file": "hx-tomselect.js",
-     "line": 277
-    },
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 2,
-     "file": "hx-tomselect.js",
-     "line": 364
-    }
-   ]
-  },
-  {
-   "weekly": 44,
-   "name": "hx-drag",
-   "version": "2.0.0",
-   "published": "2025-04-21T03:05:08.500Z",
-   "repository": "https://github.com/AjaniBilby/hx-drag",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "drag"
-   ],
-   "v2Hooks": [],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 43,
-   "name": "htmx-ext-hold",
-   "version": "0.2.0",
-   "published": "2025-10-02T04:06:58.323Z",
-   "repository": null,
-   "peerRange": "^2.0.7",
-   "peerAdmits4": false,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "hold"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 8,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "api/addClass",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.js",
-     "line": 92
-    },
-    {
-     "id": "api/removeClass",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.js",
-     "line": 106
-    },
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.js",
-     "line": 121
-    },
-    {
-     "id": "event/load",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.js",
-     "line": 138
-    }
-   ]
-  },
-  {
-   "weekly": 43,
-   "name": "pocketbase-htmx-ext-sse",
-   "version": "0.0.3",
-   "published": "2025-02-11T21:49:21.484Z",
-   "repository": "https://github.com/benallfree/pocketbase-htmx-ext-sse",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "pocketbase-sse"
-   ],
-   "v2Hooks": [
-    "onEvent",
-    "getSelectors"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 2,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 1,
-     "file": "src/htmx-ext-sse.js",
-     "line": 58
-    },
-    {
-     "id": "event/beforeCleanupElement",
-     "severity": "error",
-     "count": 1,
-     "file": "src/htmx-ext-sse.js",
-     "line": 43
-    }
-   ]
-  },
-  {
-   "weekly": 41,
-   "name": "htmx-ext-layers",
-   "version": "0.2.2",
-   "published": "2026-06-22T11:20:31.256Z",
-   "repository": "https://github.com/bgurmendi/htmx-ext-layers",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "layers"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 2,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterSettle",
-     "severity": "error",
-     "count": 1,
-     "file": "src/htmx-ext-layers.js",
-     "line": 16
-    },
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "src/htmx-ext-layers.js",
-     "line": 12
-    }
-   ]
-  },
-  {
-   "weekly": 39,
-   "name": "htmx-ext-path-deps",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:35:03.246Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "path-deps"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 3,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeOnLoad",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/path-deps.esm.js",
-     "line": 39
-    }
-   ]
-  },
-  {
-   "weekly": 38,
-   "name": "htmx-ext-concurrency-limit",
-   "version": "0.1.0",
-   "published": "2026-06-23T11:19:24.793Z",
-   "repository": "https://github.com/tresolis/htmx-ext-concurrency-limit",
-   "peerRange": "^2.0.10",
-   "peerAdmits4": false,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "concurrency-limit"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 2,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterRequest",
-     "severity": "error",
-     "count": 2,
-     "file": "src/index.js",
-     "line": 7
-    }
-   ]
-  },
-  {
-   "weekly": 37,
-   "name": "htmx-client-routes",
-   "version": "2.0.0",
-   "published": "2026-07-11T09:54:30.783Z",
-   "repository": null,
-   "peerRange": ">=4.0.0-beta.5 <5",
-   "peerAdmits4": true,
-   "verdict": "ready",
-   "api": "v4",
-   "extNames": [
-    "client-routes"
-   ],
-   "v2Hooks": [],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 4,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.js",
-     "line": 208
-    },
-    {
-     "id": "event/load",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.js",
-     "line": 209
-    }
-   ]
-  },
-  {
-   "weekly": 37,
-   "name": "hx-ext-router",
-   "version": "1.2.0",
-   "published": "2026-09-09T04:46:28.200Z",
-   "repository": "https://github.com/harihar-nautiyal/hx-router",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "dual",
-   "api": "both",
-   "extNames": [
-    "hx-router",
-    "router"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [
-    "htmx_after_history_push",
-    "htmx_after_history_replace",
-    "htmx_after_init",
-    "htmx_after_request",
-    "htmx_after_swap",
-    "htmx_before_request",
-    "htmx_before_swap",
-    "htmx_finally_request"
-   ],
-   "unknownHooks": [],
-   "errors": 18,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/hx-router.esm.js",
-     "line": 459
-    },
-    {
-     "id": "event/afterRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/hx-router.esm.js",
-     "line": 465
-    },
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/hx-router.esm.js",
-     "line": 467
-    },
-    {
-     "id": "event/beforeRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/hx-router.esm.js",
-     "line": 461
-    },
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/hx-router.esm.js",
-     "line": 463
-    },
-    {
-     "id": "event/historyRestore",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/hx-router.esm.js",
-     "line": 471
-    }
-   ]
-  },
-  {
-   "weekly": 35,
-   "name": "esc-blur-polyfill",
-   "version": "1.0.2",
-   "published": "2024-01-03T15:43:45.124Z",
-   "repository": "https://github.com/syarul/esc-blur-polyfill",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 1,
-     "file": "esc-blur-polyfill.js",
-     "line": 9
-    }
-   ]
-  },
-  {
-   "weekly": 35,
-   "name": "htmx-ext-no-load",
-   "version": "1.0.1",
-   "published": "2024-05-27T13:13:44.518Z",
-   "repository": "https://github.com/craigharman/htmx-ext-no-load",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "no-load"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeOnLoad",
-     "severity": "error",
-     "count": 1,
-     "file": "no-load.js",
-     "line": 10
-    }
-   ]
-  },
-  {
-   "weekly": 35,
-   "name": "htmx-extension-error-drawer",
-   "version": "1.0.1",
-   "published": "2023-06-15T17:01:51.598Z",
-   "repository": "https://github.com/msladecek/htmx-extension-error-drawer",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "error-drawer"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeOnLoad",
-     "severity": "error",
-     "count": 1,
-     "file": "src/error-drawer.js",
-     "line": 3
-    }
-   ]
-  },
-  {
-   "weekly": 33,
-   "name": "@datacircle/htmx",
-   "version": "0.1.0",
-   "published": "2026-12-03T00:50:17.385Z",
-   "repository": "https://github.com/waynehamadi/htmx-datacircle",
-   "peerRange": "^2.0.0 || ^4.0.0",
-   "peerAdmits4": true,
-   "verdict": "dual",
-   "api": "both",
-   "extNames": [],
-   "v2Hooks": [
-    "onEvent",
-    "transformResponse"
-   ],
-   "v4Hooks": [
-    "htmx_after_request",
-    "htmx_before_request",
-    "htmx_config_request"
-   ],
-   "unknownHooks": [],
-   "errors": 5,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "config/selfRequestsOnly",
-     "severity": "error",
-     "count": 2,
-     "file": "datacircle.js",
-     "line": 224
-    },
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 1,
-     "file": "datacircle.js",
-     "line": 209
-    },
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "datacircle.js",
-     "line": 220
-    },
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 1,
-     "file": "datacircle.js",
-     "line": 213
-    }
-   ]
-  },
-  {
-   "weekly": 32,
-   "name": "htmx-decue",
-   "version": "4.1.0",
-   "published": "2026-12-01T06:40:58.202Z",
-   "repository": "https://codeberg.org/jyri-matti/htmx-decue",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "dual",
-   "api": "both",
-   "extNames": [
-    "decue"
-   ],
-   "v2Hooks": [
-    "transformResponse"
-   ],
-   "v4Hooks": [
-    "htmx_after_request"
-   ],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 32,
-   "name": "hx-optimistic",
-   "version": "1.0.11",
-   "published": "2025-08-28T21:08:19.724Z",
-   "repository": "https://github.com/lorenseanstewart/hx-optimistic",
-   "peerRange": "^1.9.0",
-   "peerAdmits4": false,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "optimistic"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 6,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "hx-optimistic.js",
-     "line": 230
-    },
-    {
-     "id": "event/beforeRequest",
-     "severity": "error",
-     "count": 1,
-     "file": "hx-optimistic.js",
-     "line": 226
-    },
-    {
-     "id": "event/responseError",
-     "severity": "error",
-     "count": 1,
-     "file": "hx-optimistic.js",
-     "line": 228
-    },
-    {
-     "id": "event/sendError",
-     "severity": "error",
-     "count": 1,
-     "file": "hx-optimistic.js",
-     "line": 228
-    },
-    {
-     "id": "event/swapError",
-     "severity": "error",
-     "count": 1,
-     "file": "hx-optimistic.js",
-     "line": 228
-    },
-    {
-     "id": "event/timeout",
-     "severity": "error",
-     "count": 1,
-     "file": "hx-optimistic.js",
-     "line": 228
-    }
-   ]
-  },
-  {
-   "weekly": 31,
-   "name": "htmx-ext-error-page",
-   "version": "1.0.2",
-   "published": "2024-04-08T06:48:50.316Z",
-   "repository": "https://gitlab.com/nihklas/htmx-ext-error-page",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "err-page"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeOnLoad",
-     "severity": "error",
-     "count": 1,
-     "file": "index.js",
-     "line": 2
-    }
-   ]
-  },
-  {
-   "weekly": 27,
-   "name": "@amphetamarina/webloom",
-   "version": "2.0.1",
-   "published": "2026-05-21T00:25:44.966Z",
-   "repository": "https://github.com/amphetamarina/webloom",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "sse"
-   ],
-   "v2Hooks": [
-    "onEvent",
-    "getSelectors"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 2,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 1,
-     "file": "public/htmx-ext-sse.js",
-     "line": 59
-    },
-    {
-     "id": "event/beforeCleanupElement",
-     "severity": "error",
-     "count": 1,
-     "file": "public/htmx-ext-sse.js",
-     "line": 44
-    }
-   ]
-  },
-  {
-   "weekly": 26,
-   "name": "htmx-ext-transfer-encoding-chunked",
-   "version": "0.4.0",
-   "published": "2024-08-20T18:17:00.090Z",
-   "repository": "https://github.com/fabge/htmx-transfer-encoding-chunked",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "chunked-transfer"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeRequest",
-     "severity": "error",
-     "count": 1,
-     "file": "transfer-encoding-chunked.js",
-     "line": 12
-    }
-   ]
-  },
-  {
-   "weekly": 26,
-   "name": "hx-take",
-   "version": "0.3.1",
-   "published": "2023-09-22T22:05:53.148Z",
-   "repository": "https://github.com/oriol-martinez/hx-take",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [],
-   "v2Hooks": [
-    "onEvent",
-    "handleSwap"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 46,
-   "warnings": 20,
-   "rules": [
-    {
-     "id": "api/removeClass",
-     "severity": "error",
-     "count": 14,
-     "file": "dist/hx-take.js",
-     "line": 317
-    },
-    {
-     "id": "api/addClass",
-     "severity": "error",
-     "count": 12,
-     "file": "dist/hx-take.js",
-     "line": 265
-    },
-    {
-     "id": "config/swappingClass",
-     "severity": "warning",
-     "count": 10,
-     "file": "dist/hx-take.js",
-     "line": 265
-    },
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 8,
-     "file": "dist/hx-take.js",
-     "line": 565
-    },
-    {
-     "id": "config/scrollBehavior",
-     "severity": "warning",
-     "count": 4,
-     "file": "dist/hx-take.js",
-     "line": 91
-    },
-    {
-     "id": "config/settlingClass",
-     "severity": "warning",
-     "count": 4,
-     "file": "dist/hx-take.js",
-     "line": 334
-    },
-    {
-     "id": "config/defaultSwapDelay",
-     "severity": "warning",
-     "count": 2,
-     "file": "dist/hx-take.js",
-     "line": 142
-    },
-    {
-     "id": "config/defaultSwapStyle",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/hx-take.js",
-     "line": 141
-    }
-   ]
-  },
-  {
-   "weekly": 25,
-   "name": "htmx-ext-alpine-interop",
-   "version": "1.1.0",
-   "published": "2025-10-23T18:10:31.787Z",
-   "repository": "https://github.com/fchtngr/htmx-ext-alpine-interop",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "alpine-interop"
-   ],
-   "v2Hooks": [
-    "transformResponse"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
-  },
-  {
-   "weekly": 25,
-   "name": "hx-transform",
-   "version": "0.0.2",
-   "published": "2023-12-23T20:49:23.528Z",
-   "repository": "https://github.com/rohenaz/hx-transform",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "transform-response"
+    "serverless"
    ],
    "v2Hooks": [
     "onEvent",
@@ -2648,104 +1891,15 @@
    ],
    "v4Hooks": [],
    "unknownHooks": [],
-   "errors": 1,
+   "errors": 0,
    "warnings": 0,
-   "rules": [
-    {
-     "id": "event/responseError",
-     "severity": "error",
-     "count": 1,
-     "file": "index.js",
-     "line": 4
-    }
-   ]
+   "rules": []
   },
   {
-   "weekly": 24,
-   "name": "htmx-ext-event-header",
-   "version": "2.0.2",
-   "published": "2025-10-18T03:34:42.862Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "event-header"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 3,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/event-header.esm.js",
-     "line": 31
-    }
-   ]
-  },
-  {
-   "weekly": 24,
-   "name": "hx-keep",
-   "version": "1.1.1",
-   "published": "2025-05-08T08:26:00.860Z",
-   "repository": "https://github.com/AjaniBilby/hx-keep",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "hx-keep"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 3,
-   "warnings": 3,
-   "rules": [
-    {
-     "id": "attr/hx-history",
-     "severity": "warning",
-     "count": 3,
-     "file": "dist/index.js",
-     "line": 55
-    },
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/index.js",
-     "line": 10
-    },
-    {
-     "id": "event/afterRequest",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/index.js",
-     "line": 33
-    },
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/index.js",
-     "line": 40
-    }
-   ]
-  },
-  {
-   "weekly": 21,
+   "weekly": 52,
    "name": "htmx-ui",
-   "version": "0.3.0",
-   "published": "2026-10-08T16:05:20.019Z",
+   "version": "0.3.1",
+   "published": "2026-12-17T14:59:11.631Z",
    "repository": "https://github.com/susonwaiba/htmx-ui",
    "peerRange": "^4.0.0",
    "peerAdmits4": true,
@@ -2767,7 +1921,116 @@
    "rules": []
   },
   {
-   "weekly": 19,
+   "weekly": 48,
+   "name": "htmx-ext-method-override",
+   "version": "2.0.3",
+   "published": "2025-10-18T03:34:56.763Z",
+   "repository": "https://github.com/bigskysoftware/htmx-extensions",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "method-override"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 3,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/method-override.esm.js",
+     "line": 5
+    }
+   ]
+  },
+  {
+   "weekly": 48,
+   "name": "htmx-ext-skeleton",
+   "version": "0.2.0",
+   "published": "2025-10-04T05:50:04.184Z",
+   "repository": "https://github.com/jskopek/htmx-ext-skeleton",
+   "peerRange": ">=1.9.0",
+   "peerAdmits4": true,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "skeleton"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 10,
+   "warnings": 2,
+   "rules": [
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 2,
+     "file": "htmx-ext-skeleton.js",
+     "line": 95
+    },
+    {
+     "id": "ext/package",
+     "severity": "warning",
+     "count": 2,
+     "file": "htmx-ext-skeleton.js",
+     "line": 2
+    },
+    {
+     "id": "api/closest",
+     "severity": "error",
+     "count": 1,
+     "file": "htmx-ext-skeleton.js",
+     "line": 87
+    },
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 1,
+     "file": "htmx-ext-skeleton.js",
+     "line": 63
+    },
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "htmx-ext-skeleton.js",
+     "line": 21
+    },
+    {
+     "id": "event/beforeHistorySave",
+     "severity": "error",
+     "count": 1,
+     "file": "htmx-ext-skeleton.js",
+     "line": 33
+    },
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "htmx-ext-skeleton.js",
+     "line": 13
+    },
+    {
+     "id": "event/historyRestore",
+     "severity": "error",
+     "count": 1,
+     "file": "htmx-ext-skeleton.js",
+     "line": 51
+    }
+   ]
+  },
+  {
+   "weekly": 45,
    "name": "htmx-query",
    "version": "0.3.0",
    "published": "2026-08-01T04:34:29.263Z",
@@ -2854,17 +2117,810 @@
    ]
   },
   {
-   "weekly": 18,
-   "name": "htmx-refresh-href",
-   "version": "1.0.0",
-   "published": "2024-02-10T18:33:24.356Z",
-   "repository": "https://github.com/jyrimatti/htmx-refresh-href",
+   "weekly": 44,
+   "name": "htmx-ext-x402",
+   "version": "1.0.1",
+   "published": "2026-10-23T11:26:03.627Z",
+   "repository": null,
    "peerRange": null,
    "peerAdmits4": null,
    "verdict": "breaks",
    "api": "v2",
    "extNames": [
-    "refresh-href"
+    "x402"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 4,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.cjs",
+     "line": 99
+    },
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.cjs",
+     "line": 90
+    }
+   ]
+  },
+  {
+   "weekly": 43,
+   "name": "@correntelabs/htmx-x402",
+   "version": "1.0.1",
+   "published": "2026-10-23T11:25:56.212Z",
+   "repository": null,
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "x402"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 4,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.cjs",
+     "line": 99
+    },
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.cjs",
+     "line": 90
+    }
+   ]
+  },
+  {
+   "weekly": 42,
+   "name": "htmx-booster-pack",
+   "version": "1.3.0",
+   "published": "2026-12-08T17:24:15.662Z",
+   "repository": "https://github.com/croxton/htmx-booster-pack",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [],
+   "v2Hooks": [
+    "onEvent",
+    "transformResponse"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 42,
+   "name": "htmx-x402",
+   "version": "1.0.1",
+   "published": "2026-10-23T11:25:49.670Z",
+   "repository": null,
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "x402"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 4,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.cjs",
+     "line": 99
+    },
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.cjs",
+     "line": 90
+    }
+   ]
+  },
+  {
+   "weekly": 41,
+   "name": "@jop-software/hx-chart",
+   "version": "1.0.2",
+   "published": "2023-12-29T11:18:23.599Z",
+   "repository": "https://github.com/jop-software/hx-chart",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "hx-chart"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/hx-chart.umd.js",
+     "line": 1
+    }
+   ]
+  },
+  {
+   "weekly": 41,
+   "name": "htmx-ext-layers",
+   "version": "0.2.2",
+   "published": "2026-06-22T11:20:31.256Z",
+   "repository": "https://github.com/bgurmendi/htmx-ext-layers",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "layers"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 2,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterSettle",
+     "severity": "error",
+     "count": 1,
+     "file": "src/htmx-ext-layers.js",
+     "line": 16
+    },
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "src/htmx-ext-layers.js",
+     "line": 12
+    }
+   ]
+  },
+  {
+   "weekly": 41,
+   "name": "htmx-route-announcer",
+   "version": "0.0.8",
+   "published": "2024-05-25T02:02:38.268Z",
+   "repository": null,
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "route-announcer"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 39,
+   "name": "hx-tomselect",
+   "version": "2.0.0",
+   "published": "2026-04-02T10:41:13.499Z",
+   "repository": "https://github.com/KiwiKid/hx-tomselect",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [
+    "tomselect"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [
+    "htmx_after_init"
+   ],
+   "unknownHooks": [],
+   "errors": 5,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 3,
+     "file": "hx-tomselect.js",
+     "line": 277
+    },
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 2,
+     "file": "hx-tomselect.js",
+     "line": 364
+    }
+   ]
+  },
+  {
+   "weekly": 34,
+   "name": "htmx-ext-attribute-tools",
+   "version": "1.0.1",
+   "published": "2025-03-13T15:31:10.959Z",
+   "repository": "https://github.com/jamcole/htmx-ext-attribute-tools",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "attribute-tools"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 1,
+     "file": "attribute-tools.js",
+     "line": 88
+    }
+   ]
+  },
+  {
+   "weekly": 34,
+   "name": "htmx-ext-no-cache",
+   "version": "1.0.2",
+   "published": "2024-05-27T13:14:07.976Z",
+   "repository": "https://github.com/craig-harman/htmx-ext-no-cache",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "no-cache"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "no-cache.js",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "weekly": 33,
+   "name": "hx-ext-router",
+   "version": "1.2.0",
+   "published": "2026-09-09T04:46:28.200Z",
+   "repository": "https://github.com/harihar-nautiyal/hx-router",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [
+    "hx-router",
+    "router"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [
+    "htmx_after_history_push",
+    "htmx_after_history_replace",
+    "htmx_after_init",
+    "htmx_after_request",
+    "htmx_after_swap",
+    "htmx_before_request",
+    "htmx_before_swap",
+    "htmx_finally_request"
+   ],
+   "unknownHooks": [],
+   "errors": 18,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/hx-router.esm.js",
+     "line": 459
+    },
+    {
+     "id": "event/afterRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/hx-router.esm.js",
+     "line": 465
+    },
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/hx-router.esm.js",
+     "line": 467
+    },
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/hx-router.esm.js",
+     "line": 461
+    },
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/hx-router.esm.js",
+     "line": 463
+    },
+    {
+     "id": "event/historyRestore",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/hx-router.esm.js",
+     "line": 471
+    }
+   ]
+  },
+  {
+   "weekly": 31,
+   "name": "pocketbase-htmx-ext-sse",
+   "version": "0.0.3",
+   "published": "2025-02-11T21:49:21.484Z",
+   "repository": "https://github.com/benallfree/pocketbase-htmx-ext-sse",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "pocketbase-sse"
+   ],
+   "v2Hooks": [
+    "onEvent",
+    "getSelectors"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 2,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 1,
+     "file": "src/htmx-ext-sse.js",
+     "line": 58
+    },
+    {
+     "id": "event/beforeCleanupElement",
+     "severity": "error",
+     "count": 1,
+     "file": "src/htmx-ext-sse.js",
+     "line": 43
+    }
+   ]
+  },
+  {
+   "weekly": 30,
+   "name": "@hibira-io/htmx",
+   "version": "0.1.0",
+   "published": "2026-11-01T14:47:23.909Z",
+   "repository": "https://github.com/hibira-io/htmx",
+   "peerRange": "^2.0.0 || ^4.0.0",
+   "peerAdmits4": true,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [
+    "hibira"
+   ],
+   "v2Hooks": [
+    "onEvent",
+    "getSelectors"
+   ],
+   "v4Hooks": [
+    "htmx_after_process",
+    "htmx_before_cleanup"
+   ],
+   "unknownHooks": [],
+   "errors": 7,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 3,
+     "file": "index.js",
+     "line": 1
+    },
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/hibira.js",
+     "line": 219
+    },
+    {
+     "id": "event/beforeCleanupElement",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/hibira.js",
+     "line": 220
+    }
+   ]
+  },
+  {
+   "weekly": 30,
+   "name": "htmx-class-manager",
+   "version": "1.1.0",
+   "published": "2025-12-06T01:54:34.521Z",
+   "repository": "https://github.com/ecbalarain/htmx-class-manager",
+   "peerRange": "^2.0.0 || ^1.9.0",
+   "peerAdmits4": false,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "class-manager"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 3,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/class-manager.js",
+     "line": 41
+    },
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/class-manager.js",
+     "line": 29
+    },
+    {
+     "id": "event/load",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/class-manager.js",
+     "line": 46
+    }
+   ]
+  },
+  {
+   "weekly": 29,
+   "name": "htmx-ext-route-layout",
+   "version": "0.1.4",
+   "published": "2026-06-08T13:32:15.047Z",
+   "repository": "https://github.com/hsl0/htmx-ext-route-layout",
+   "peerRange": "^2.0.10",
+   "peerAdmits4": false,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [
+    "route-layout"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 28,
+   "name": "@pariharshyamu/morph",
+   "version": "2.0.1",
+   "published": "2026-02-22T13:01:32.085Z",
+   "repository": null,
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "morph"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 5,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 2,
+     "file": "morph.js",
+     "line": 13
+    },
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 1,
+     "file": "morph.js",
+     "line": 1051
+    },
+    {
+     "id": "event/afterSettle",
+     "severity": "error",
+     "count": 1,
+     "file": "morph.js",
+     "line": 1081
+    },
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "morph.js",
+     "line": 13
+    }
+   ]
+  },
+  {
+   "weekly": 28,
+   "name": "hx-drag",
+   "version": "2.0.0",
+   "published": "2025-04-21T03:05:08.500Z",
+   "repository": "https://github.com/AjaniBilby/hx-drag",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "drag"
+   ],
+   "v2Hooks": [],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 28,
+   "name": "hx-take",
+   "version": "0.3.1",
+   "published": "2023-09-22T22:05:53.148Z",
+   "repository": "https://github.com/oriol-martinez/hx-take",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [],
+   "v2Hooks": [
+    "onEvent",
+    "handleSwap"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 46,
+   "warnings": 20,
+   "rules": [
+    {
+     "id": "api/removeClass",
+     "severity": "error",
+     "count": 14,
+     "file": "dist/hx-take.js",
+     "line": 317
+    },
+    {
+     "id": "api/addClass",
+     "severity": "error",
+     "count": 12,
+     "file": "dist/hx-take.js",
+     "line": 265
+    },
+    {
+     "id": "config/swappingClass",
+     "severity": "warning",
+     "count": 10,
+     "file": "dist/hx-take.js",
+     "line": 265
+    },
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 8,
+     "file": "dist/hx-take.js",
+     "line": 565
+    },
+    {
+     "id": "config/scrollBehavior",
+     "severity": "warning",
+     "count": 4,
+     "file": "dist/hx-take.js",
+     "line": 91
+    },
+    {
+     "id": "config/settlingClass",
+     "severity": "warning",
+     "count": 4,
+     "file": "dist/hx-take.js",
+     "line": 334
+    },
+    {
+     "id": "config/defaultSwapDelay",
+     "severity": "warning",
+     "count": 2,
+     "file": "dist/hx-take.js",
+     "line": 142
+    },
+    {
+     "id": "config/defaultSwapStyle",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/hx-take.js",
+     "line": 141
+    }
+   ]
+  },
+  {
+   "weekly": 27,
+   "name": "htmx-persist-fields",
+   "version": "1.0.5",
+   "published": "2024-11-11T19:25:33.619Z",
+   "repository": "https://github.com/jyrimatti/htmx-persist-fields",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "persist-fields"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 10,
+   "warnings": 2,
+   "rules": [
+    {
+     "id": "api/closest",
+     "severity": "error",
+     "count": 6,
+     "file": "dist/persist-fields.js",
+     "line": 498
+    },
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/persist-fields.js",
+     "line": 97
+    },
+    {
+     "id": "config/disableSelector",
+     "severity": "warning",
+     "count": 2,
+     "file": "dist/persist-fields.js",
+     "line": 498
+    },
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/persist-fields.js",
+     "line": 554
+    }
+   ]
+  },
+  {
+   "weekly": 27,
+   "name": "hx-dataset-include",
+   "version": "0.0.6",
+   "published": "2024-06-19T21:21:33.728Z",
+   "repository": "https://github.com/sombriks/hx-dataset-include",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "hx-dataset-include"
+   ],
+   "v2Hooks": [
+    "encodeParameters"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 25,
+   "name": "htmx-decue",
+   "version": "4.1.0",
+   "published": "2026-12-01T06:40:58.202Z",
+   "repository": "https://codeberg.org/jyri-matti/htmx-decue",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [
+    "decue"
+   ],
+   "v2Hooks": [
+    "transformResponse"
+   ],
+   "v4Hooks": [
+    "htmx_after_request"
+   ],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 24,
+   "name": "htmx-ext-hold",
+   "version": "0.2.0",
+   "published": "2025-10-02T04:06:58.323Z",
+   "repository": null,
+   "peerRange": "^2.0.7",
+   "peerAdmits4": false,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "hold"
    ],
    "v2Hooks": [
     "onEvent"
@@ -2875,30 +2931,687 @@
    "warnings": 0,
    "rules": [
     {
-     "id": "event/beforeRequest",
-     "severity": "error",
-     "count": 4,
-     "file": "dist/refresh-href.js",
-     "line": 11
-    },
-    {
-     "id": "api/closest",
+     "id": "api/addClass",
      "severity": "error",
      "count": 2,
-     "file": "dist/refresh-href.js",
-     "line": 22
+     "file": "dist/index.js",
+     "line": 92
+    },
+    {
+     "id": "api/removeClass",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.js",
+     "line": 106
     },
     {
      "id": "event/afterProcessNode",
      "severity": "error",
      "count": 2,
-     "file": "dist/refresh-href.js",
-     "line": 17
+     "file": "dist/index.js",
+     "line": 121
+    },
+    {
+     "id": "event/load",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/index.js",
+     "line": 138
     }
    ]
   },
   {
-   "weekly": 18,
+   "weekly": 23,
+   "name": "@amphetamarina/webloom",
+   "version": "2.0.1",
+   "published": "2026-05-21T00:25:44.966Z",
+   "repository": "https://github.com/amphetamarina/webloom",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "sse"
+   ],
+   "v2Hooks": [
+    "onEvent",
+    "getSelectors"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 2,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 1,
+     "file": "public/htmx-ext-sse.js",
+     "line": 59
+    },
+    {
+     "id": "event/beforeCleanupElement",
+     "severity": "error",
+     "count": 1,
+     "file": "public/htmx-ext-sse.js",
+     "line": 44
+    }
+   ]
+  },
+  {
+   "weekly": 22,
+   "name": "@htmx/template-htmx-ext",
+   "version": "1.0.4",
+   "published": "2024-11-07T20:52:40.195Z",
+   "repository": "https://github.com/zeiss/template-htmx-ext",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "example"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 19,
+   "name": "htmx-ext-no-load",
+   "version": "1.0.1",
+   "published": "2024-05-27T13:13:44.518Z",
+   "repository": "https://github.com/craigharman/htmx-ext-no-load",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "no-load"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeOnLoad",
+     "severity": "error",
+     "count": 1,
+     "file": "no-load.js",
+     "line": 10
+    }
+   ]
+  },
+  {
+   "weekly": 19,
+   "name": "htmx-magnify",
+   "version": "1.0.0",
+   "published": "2026-07-25T12:21:53.643Z",
+   "repository": "https://github.com/Sandeepv68/htmx-magnify",
+   "peerRange": ">=1.9.0",
+   "peerAdmits4": true,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "magnify"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 6,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/load",
+     "severity": "error",
+     "count": 4,
+     "file": "dist/htmx-magnify.js",
+     "line": 259
+    },
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/htmx-magnify.js",
+     "line": 259
+    }
+   ]
+  },
+  {
+   "weekly": 19,
+   "name": "htmx-refresh-href",
+   "version": "4.0.0",
+   "published": "2026-12-19T20:53:03.450Z",
+   "repository": "https://codeberg.org/jyri-matti/htmx-refresh-href",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [
+    "refresh-href"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [
+    "htmx_after_process",
+    "htmx_before_request"
+   ],
+   "unknownHooks": [],
+   "errors": 14,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "api/closest",
+     "severity": "error",
+     "count": 6,
+     "file": "dist/htmx-refresh-href.js",
+     "line": 29
+    },
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 6,
+     "file": "dist/htmx-refresh-href.js",
+     "line": 18
+    },
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 2,
+     "file": "dist/htmx-refresh-href.js",
+     "line": 24
+    }
+   ]
+  },
+  {
+   "weekly": 19,
+   "name": "htmx-transition-manager",
+   "version": "1.0.0",
+   "published": "2025-12-06T03:15:40.327Z",
+   "repository": "https://github.com/ecbalarain/htmx-transition-manager",
+   "peerRange": ">=1.9.0",
+   "peerAdmits4": true,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "transition-manager"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 5,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 2,
+     "file": "htmx-transition-manager.js",
+     "line": 140
+    },
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 2,
+     "file": "htmx-transition-manager.js",
+     "line": 136
+    },
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 1,
+     "file": "htmx-transition-manager.js",
+     "line": 11
+    }
+   ]
+  },
+  {
+   "weekly": 17,
+   "name": "esc-blur-polyfill",
+   "version": "1.0.2",
+   "published": "2024-01-03T15:43:45.124Z",
+   "repository": "https://github.com/syarul/esc-blur-polyfill",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 1,
+     "file": "esc-blur-polyfill.js",
+     "line": 9
+    }
+   ]
+  },
+  {
+   "weekly": 17,
+   "name": "htmx-ext-transfer-encoding-chunked",
+   "version": "0.4.0",
+   "published": "2024-08-20T18:17:00.090Z",
+   "repository": "https://github.com/fabge/htmx-transfer-encoding-chunked",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "chunked-transfer"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "transfer-encoding-chunked.js",
+     "line": 12
+    }
+   ]
+  },
+  {
+   "weekly": 16,
+   "name": "htmx-ext-concurrency-limit",
+   "version": "0.1.0",
+   "published": "2026-06-23T11:19:24.793Z",
+   "repository": "https://github.com/tresolis/htmx-ext-concurrency-limit",
+   "peerRange": "^2.0.10",
+   "peerAdmits4": false,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "concurrency-limit"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 2,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterRequest",
+     "severity": "error",
+     "count": 2,
+     "file": "src/index.js",
+     "line": 7
+    }
+   ]
+  },
+  {
+   "weekly": 16,
+   "name": "htmx-ext-preserve-params",
+   "version": "1.0.0",
+   "published": "2026-01-02T10:13:48.625Z",
+   "repository": null,
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "preserve-params"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/main.js",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "weekly": 16,
+   "name": "htmx-ext-toast",
+   "version": "0.1.0",
+   "published": "2026-06-22T08:46:48.993Z",
+   "repository": "https://github.com/bgurmendi/htmx-ext-toast",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "src/htmx-ext-toast.js",
+     "line": 516
+    }
+   ]
+  },
+  {
+   "weekly": 16,
+   "name": "htmx-ext-transport",
+   "version": "0.1.0",
+   "published": "2026-03-13T16:38:16.483Z",
+   "repository": "https://github.com/roycamp/htmx-ext-transport",
+   "peerRange": ">=4.0.0-alpha7",
+   "peerAdmits4": true,
+   "verdict": "ready",
+   "api": "v4",
+   "extNames": [
+    "hx-transport"
+   ],
+   "v2Hooks": [],
+   "v4Hooks": [
+    "htmx_config_request"
+   ],
+   "unknownHooks": [],
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  {
+   "weekly": 16,
+   "name": "htmx-extension-error-drawer",
+   "version": "1.0.1",
+   "published": "2023-06-15T17:01:51.598Z",
+   "repository": "https://github.com/msladecek/htmx-extension-error-drawer",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "error-drawer"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeOnLoad",
+     "severity": "error",
+     "count": 1,
+     "file": "src/error-drawer.js",
+     "line": 3
+    }
+   ]
+  },
+  {
+   "weekly": 14,
+   "name": "htmx-ext-busy",
+   "version": "0.0.1",
+   "published": "2025-09-11T18:35:31.971Z",
+   "repository": "https://github.com/imbolc/htmx-ext-busy",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "hx-busy"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "busy.js",
+     "line": 59
+    }
+   ]
+  },
+  {
+   "weekly": 14,
+   "name": "htmx-ext-hash-select",
+   "version": "2.0.0",
+   "published": "2025-01-05T11:04:14.665Z",
+   "repository": null,
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "hash-select"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "hash-select.js",
+     "line": 3
+    }
+   ]
+  },
+  {
+   "weekly": 13,
+   "name": "@datacircle/htmx",
+   "version": "0.1.0",
+   "published": "2026-12-03T00:50:17.385Z",
+   "repository": "https://github.com/waynehamadi/htmx-datacircle",
+   "peerRange": "^2.0.0 || ^4.0.0",
+   "peerAdmits4": true,
+   "verdict": "dual",
+   "api": "both",
+   "extNames": [],
+   "v2Hooks": [
+    "onEvent",
+    "transformResponse"
+   ],
+   "v4Hooks": [
+    "htmx_after_request",
+    "htmx_before_request",
+    "htmx_config_request"
+   ],
+   "unknownHooks": [],
+   "errors": 5,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "config/selfRequestsOnly",
+     "severity": "error",
+     "count": 2,
+     "file": "datacircle.js",
+     "line": 224
+    },
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 1,
+     "file": "datacircle.js",
+     "line": 209
+    },
+    {
+     "id": "event/beforeSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "datacircle.js",
+     "line": 220
+    },
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 1,
+     "file": "datacircle.js",
+     "line": 213
+    }
+   ]
+  },
+  {
+   "weekly": 13,
+   "name": "hx-transform",
+   "version": "0.0.2",
+   "published": "2023-12-23T20:49:23.528Z",
+   "repository": "https://github.com/rohenaz/hx-transform",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "transform-response"
+   ],
+   "v2Hooks": [
+    "onEvent",
+    "transformResponse"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/responseError",
+     "severity": "error",
+     "count": 1,
+     "file": "index.js",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "weekly": 11,
+   "name": "domx-dataos",
+   "version": "0.1.0",
+   "published": "2025-12-11T05:28:05.306Z",
+   "repository": "https://github.com/adamzwasserman/domx",
+   "peerRange": null,
+   "peerAdmits4": null,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "domx"
+   ],
+   "v2Hooks": [
+    "onEvent"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 16,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/configRequest",
+     "severity": "error",
+     "count": 6,
+     "file": "dist/domx-htmx.esm.js",
+     "line": 1
+    },
+    {
+     "id": "attr/hx-ext",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/domx-htmx.esm.js",
+     "line": 17
+    },
+    {
+     "id": "event/beforeCleanupElement",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/domx-htmx.esm.js",
+     "line": 1
+    },
+    {
+     "id": "event/beforeProcessNode",
+     "severity": "error",
+     "count": 3,
+     "file": "dist/domx-htmx.esm.js",
+     "line": 1
+    },
+    {
+     "id": "event/afterSwap",
+     "severity": "error",
+     "count": 1,
+     "file": "src/domx-htmx.js",
+     "line": 154
+    }
+   ]
+  },
+  {
+   "weekly": 7,
+   "name": "htmxxx",
+   "version": "1.0.0",
+   "published": "2025-10-08T22:49:44.756Z",
+   "repository": "https://github.com/bigguysoftware/htmxxx",
+   "peerRange": ">=2.0.0",
+   "peerAdmits4": true,
+   "verdict": "breaks",
+   "api": "v2",
+   "extNames": [
+    "htmxxx"
+   ],
+   "v2Hooks": [
+    "onEvent",
+    "getSelectors"
+   ],
+   "v4Hooks": [],
+   "unknownHooks": [],
+   "errors": 1,
+   "warnings": 0,
+   "rules": [
+    {
+     "id": "event/afterProcessNode",
+     "severity": "error",
+     "count": 1,
+     "file": "dist/ext/htmxxx.js",
+     "line": 61
+    }
+   ]
+  },
+  {
+   "weekly": 7,
    "name": "hx-router",
    "version": "1.2.0",
    "published": "2026-09-09T15:36:59.545Z",
@@ -2973,111 +3686,18 @@
    ]
   },
   {
-   "weekly": 16,
-   "name": "@correntelabs/htmx-x402",
-   "version": "1.0.1",
-   "published": "2026-10-23T11:25:56.212Z",
-   "repository": null,
+   "weekly": 2,
+   "name": "htmx-ext-error-page",
+   "version": "1.0.2",
+   "published": "2024-04-08T06:48:50.316Z",
+   "repository": "https://gitlab.com/nihklas/htmx-ext-error-page",
    "peerRange": null,
    "peerAdmits4": null,
    "verdict": "breaks",
    "api": "v2",
    "extNames": [
-    "x402"
+    "err-page"
    ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 4,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.cjs",
-     "line": 99
-    },
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.cjs",
-     "line": 90
-    }
-   ]
-  },
-  {
-   "weekly": 16,
-   "name": "domx-dataos",
-   "version": "0.1.0",
-   "published": "2025-12-11T05:28:05.306Z",
-   "repository": "https://github.com/adamzwasserman/domx",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "domx"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 16,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 6,
-     "file": "dist/domx-htmx.esm.js",
-     "line": 1
-    },
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/domx-htmx.esm.js",
-     "line": 17
-    },
-    {
-     "id": "event/beforeCleanupElement",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/domx-htmx.esm.js",
-     "line": 1
-    },
-    {
-     "id": "event/beforeProcessNode",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/domx-htmx.esm.js",
-     "line": 1
-    },
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "src/domx-htmx.js",
-     "line": 154
-    }
-   ]
-  },
-  {
-   "weekly": 16,
-   "name": "htmx-ext-toast",
-   "version": "0.1.0",
-   "published": "2026-06-22T08:46:48.993Z",
-   "repository": "https://github.com/bgurmendi/htmx-ext-toast",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [],
    "v2Hooks": [
     "onEvent"
    ],
@@ -3087,630 +3707,13 @@
    "warnings": 0,
    "rules": [
     {
-     "id": "event/afterRequest",
+     "id": "event/beforeOnLoad",
      "severity": "error",
      "count": 1,
-     "file": "src/htmx-ext-toast.js",
-     "line": 516
-    }
-   ]
-  },
-  {
-   "weekly": 16,
-   "name": "htmx-ext-x402",
-   "version": "1.0.1",
-   "published": "2026-10-23T11:26:03.627Z",
-   "repository": null,
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "x402"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 4,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.cjs",
-     "line": 99
-    },
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.cjs",
-     "line": 90
-    }
-   ]
-  },
-  {
-   "weekly": 16,
-   "name": "htmx-x402",
-   "version": "1.0.1",
-   "published": "2026-10-23T11:25:49.670Z",
-   "repository": null,
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "x402"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 4,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.cjs",
-     "line": 99
-    },
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/index.cjs",
-     "line": 90
-    }
-   ]
-  },
-  {
-   "weekly": 14,
-   "name": "htmxxx",
-   "version": "1.0.0",
-   "published": "2025-10-08T22:49:44.756Z",
-   "repository": "https://github.com/bigguysoftware/htmxxx",
-   "peerRange": ">=2.0.0",
-   "peerAdmits4": true,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "htmxxx"
-   ],
-   "v2Hooks": [
-    "onEvent",
-    "getSelectors"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/ext/htmxxx.js",
-     "line": 61
-    }
-   ]
-  },
-  {
-   "weekly": 13,
-   "name": "@hibira-io/htmx",
-   "version": "0.1.0",
-   "published": "2026-11-01T14:47:23.909Z",
-   "repository": "https://github.com/hibira-io/htmx",
-   "peerRange": "^2.0.0 || ^4.0.0",
-   "peerAdmits4": true,
-   "verdict": "dual",
-   "api": "both",
-   "extNames": [
-    "hibira"
-   ],
-   "v2Hooks": [
-    "onEvent",
-    "getSelectors"
-   ],
-   "v4Hooks": [
-    "htmx_after_process",
-    "htmx_before_cleanup"
-   ],
-   "unknownHooks": [],
-   "errors": 7,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 3,
      "file": "index.js",
-     "line": 1
-    },
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/hibira.js",
-     "line": 219
-    },
-    {
-     "id": "event/beforeCleanupElement",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/hibira.js",
-     "line": 220
-    }
-   ]
-  },
-  {
-   "weekly": 11,
-   "name": "htmx-ext-attribute-tools",
-   "version": "1.0.1",
-   "published": "2025-03-13T15:31:10.959Z",
-   "repository": "https://github.com/jamcole/htmx-ext-attribute-tools",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "attribute-tools"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterProcessNode",
-     "severity": "error",
-     "count": 1,
-     "file": "attribute-tools.js",
-     "line": 88
-    }
-   ]
-  },
-  {
-   "weekly": 10,
-   "name": "htmx-ext-method-override",
-   "version": "2.0.3",
-   "published": "2025-10-18T03:34:56.763Z",
-   "repository": "https://github.com/bigskysoftware/htmx-extensions",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "method-override"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 3,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 3,
-     "file": "dist/method-override.esm.js",
-     "line": 5
-    }
-   ]
-  },
-  {
-   "weekly": 10,
-   "name": "htmx-ext-skeleton",
-   "version": "0.2.0",
-   "published": "2025-10-04T05:50:04.184Z",
-   "repository": "https://github.com/jskopek/htmx-ext-skeleton",
-   "peerRange": ">=1.9.0",
-   "peerAdmits4": true,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "skeleton"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 10,
-   "warnings": 2,
-   "rules": [
-    {
-     "id": "event/beforeRequest",
-     "severity": "error",
-     "count": 2,
-     "file": "htmx-ext-skeleton.js",
-     "line": 95
-    },
-    {
-     "id": "ext/package",
-     "severity": "warning",
-     "count": 2,
-     "file": "htmx-ext-skeleton.js",
      "line": 2
-    },
-    {
-     "id": "api/closest",
-     "severity": "error",
-     "count": 1,
-     "file": "htmx-ext-skeleton.js",
-     "line": 87
-    },
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 1,
-     "file": "htmx-ext-skeleton.js",
-     "line": 63
-    },
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "htmx-ext-skeleton.js",
-     "line": 21
-    },
-    {
-     "id": "event/beforeHistorySave",
-     "severity": "error",
-     "count": 1,
-     "file": "htmx-ext-skeleton.js",
-     "line": 33
-    },
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "htmx-ext-skeleton.js",
-     "line": 13
-    },
-    {
-     "id": "event/historyRestore",
-     "severity": "error",
-     "count": 1,
-     "file": "htmx-ext-skeleton.js",
-     "line": 51
     }
    ]
-  },
-  {
-   "weekly": 9,
-   "name": "@pariharshyamu/morph",
-   "version": "2.0.1",
-   "published": "2026-02-22T13:01:32.085Z",
-   "repository": null,
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "morph"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 5,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 2,
-     "file": "morph.js",
-     "line": 13
-    },
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 1,
-     "file": "morph.js",
-     "line": 1051
-    },
-    {
-     "id": "event/afterSettle",
-     "severity": "error",
-     "count": 1,
-     "file": "morph.js",
-     "line": 1081
-    },
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "morph.js",
-     "line": 13
-    }
-   ]
-  },
-  {
-   "weekly": 9,
-   "name": "htmx-class-manager",
-   "version": "1.1.0",
-   "published": "2025-12-06T01:54:34.521Z",
-   "repository": "https://github.com/ecbalarain/htmx-class-manager",
-   "peerRange": "^2.0.0 || ^1.9.0",
-   "peerAdmits4": false,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "class-manager"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 3,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/class-manager.js",
-     "line": 41
-    },
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/class-manager.js",
-     "line": 29
-    },
-    {
-     "id": "event/load",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/class-manager.js",
-     "line": 46
-    }
-   ]
-  },
-  {
-   "weekly": 9,
-   "name": "htmx-ext-hash-select",
-   "version": "2.0.0",
-   "published": "2025-01-05T11:04:14.665Z",
-   "repository": null,
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "hash-select"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 1,
-     "file": "hash-select.js",
-     "line": 3
-    }
-   ]
-  },
-  {
-   "weekly": 9,
-   "name": "hx-mirror",
-   "version": "1.0.6",
-   "published": "2025-08-09T11:04:30.175Z",
-   "repository": "https://github.com/hyperbricks/hx-mirror",
-   "peerRange": "^2.0.6",
-   "peerAdmits4": false,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "mirror"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 12,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/oobAfterSwap",
-     "severity": "error",
-     "count": 8,
-     "file": "dist/hx-mirror.cjs.js",
-     "line": 1
-    },
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 4,
-     "file": "dist/hx-mirror.cjs.js",
-     "line": 1
-    }
-   ]
-  },
-  {
-   "weekly": 8,
-   "name": "htmx-magnify",
-   "version": "1.0.0",
-   "published": "2026-07-25T12:21:53.643Z",
-   "repository": "https://github.com/Sandeepv68/htmx-magnify",
-   "peerRange": ">=1.9.0",
-   "peerAdmits4": true,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "magnify"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 6,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/load",
-     "severity": "error",
-     "count": 4,
-     "file": "dist/htmx-magnify.js",
-     "line": 259
-    },
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 2,
-     "file": "dist/htmx-magnify.js",
-     "line": 259
-    }
-   ]
-  },
-  {
-   "weekly": 8,
-   "name": "htmx-transition-manager",
-   "version": "1.0.0",
-   "published": "2025-12-06T03:15:40.327Z",
-   "repository": "https://github.com/ecbalarain/htmx-transition-manager",
-   "peerRange": ">=1.9.0",
-   "peerAdmits4": true,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "transition-manager"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 5,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/afterSwap",
-     "severity": "error",
-     "count": 2,
-     "file": "htmx-transition-manager.js",
-     "line": 140
-    },
-    {
-     "id": "event/beforeSwap",
-     "severity": "error",
-     "count": 2,
-     "file": "htmx-transition-manager.js",
-     "line": 136
-    },
-    {
-     "id": "attr/hx-ext",
-     "severity": "error",
-     "count": 1,
-     "file": "htmx-transition-manager.js",
-     "line": 11
-    }
-   ]
-  },
-  {
-   "weekly": 7,
-   "name": "htmx-ext-busy",
-   "version": "0.0.1",
-   "published": "2025-09-11T18:35:31.971Z",
-   "repository": "https://github.com/imbolc/htmx-ext-busy",
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "hx-busy"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/beforeRequest",
-     "severity": "error",
-     "count": 1,
-     "file": "busy.js",
-     "line": 59
-    }
-   ]
-  },
-  {
-   "weekly": 5,
-   "name": "htmx-ext-preserve-params",
-   "version": "1.0.0",
-   "published": "2026-01-02T10:13:48.625Z",
-   "repository": null,
-   "peerRange": null,
-   "peerAdmits4": null,
-   "verdict": "breaks",
-   "api": "v2",
-   "extNames": [
-    "preserve-params"
-   ],
-   "v2Hooks": [
-    "onEvent"
-   ],
-   "v4Hooks": [],
-   "unknownHooks": [],
-   "errors": 1,
-   "warnings": 0,
-   "rules": [
-    {
-     "id": "event/configRequest",
-     "severity": "error",
-     "count": 1,
-     "file": "dist/main.js",
-     "line": 4
-    }
-   ]
-  },
-  {
-   "weekly": 5,
-   "name": "htmx-ext-transport",
-   "version": "0.1.0",
-   "published": "2026-03-13T16:38:16.483Z",
-   "repository": "https://github.com/roycamp/htmx-ext-transport",
-   "peerRange": ">=4.0.0-alpha7",
-   "peerAdmits4": true,
-   "verdict": "ready",
-   "api": "v4",
-   "extNames": [
-    "hx-transport"
-   ],
-   "v2Hooks": [],
-   "v4Hooks": [
-    "htmx_config_request"
-   ],
-   "unknownHooks": [],
-   "errors": 0,
-   "warnings": 0,
-   "rules": []
   }
  ]
 }
